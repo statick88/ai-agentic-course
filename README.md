@@ -1,6 +1,8 @@
 # De token a agente
 
-Curso web estático e independiente en español sobre fundamentos de IA, LLM, sistemas agénticos y prácticas de desarrollo. No está publicado todavía y no implica afiliación con los proyectos o referencias citados.
+Curso web estático e independiente en español sobre fundamentos de IA, LLM, sistemas agénticos y prácticas de desarrollo. No implica afiliación con los proyectos o referencias citados.
+
+[Presentación web](https://statick88.github.io/ai-agentic-course/) · [Curso de Python](https://statick88.github.io/Course_of_python/)
 
 ## Abrir localmente
 
@@ -51,12 +53,14 @@ La presentación incluye **Fira Code Nerd Font** autoalojada, en regular y negri
 
 Repositorio: https://github.com/statick88/ai-agentic-course
 
-Destino de publicación: https://statick88.github.io/ai-agentic-course/
+GitHub Pages: https://statick88.github.io/ai-agentic-course/
 
 ## Material y atribución
 
 El curso es una explicación original. La referencia pública al capítulo del libro figura como lectura complementaria en `SOURCES.md`; no se reproduce su texto ni ilustraciones. ODD y RDD se atribuyen a la documentación de Gentle AI, no a ese capítulo.
 
-## Preparación para publicación
+## Publicación
 
-Antes de publicar, defina el propietario y URL del repositorio, revise las fuentes, confirme la licencia y valide el comportamiento en navegador. No invente una URL de despliegue ni comandos de herramientas que no estén documentados.
+GitHub Pages sirve los archivos estáticos de la raíz de `main`; `.nojekyll` evita transformaciones de Jekyll. No hay compilación ni dependencias de ejecución. Antes de actualizar la publicación, ejecute las pruebas anteriores y compruebe la carga en navegador.
+
+Las imágenes 3D personalizadas quedan pendientes de recibir archivos o enlaces con permiso de uso. Su ausencia no afecta al funcionamiento de esta versión.
