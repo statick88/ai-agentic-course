@@ -41,6 +41,14 @@ CHROME_BIN="/ruta/al/ejecutable/chromium" node tests/browser.cjs
 
 Comprueba navegación, foco, enlaces internos, lectura accesible, fases ODD y ausencia de solapamiento a 320, 390, 768 y 1440 px. Abre un perfil aislado en `.verification/` (ignorado por Git). Las capturas y perfiles de comprobación no se publican. La revisión visual sigue siendo recomendable antes de publicar.
 
+## Autor y contacto
+
+**Diego Medardo Saavedra García** · [Sitio personal](https://statick88.github.io)
+
+Repositorio: https://github.com/statick88/ai-agentic-course
+
+Destino de publicación: https://statick88.github.io/ai-agentic-course/
+
 ## Material y atribución
 
 El curso es una explicación original. La referencia pública al capítulo del libro figura como lectura complementaria en `SOURCES.md`; no se reproduce su texto ni ilustraciones. ODD y RDD se atribuyen a la documentación de Gentle AI, no a ese capítulo.
