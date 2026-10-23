@@ -45,7 +45,7 @@ Comprueba navegación, foco, enlaces internos, lectura accesible, fases ODD y au
 
 ## Tipografía
 
-La presentación incluye **Fira Code Nerd Font** autoalojada, en regular y negrita. No exige instalar fuentes ni usa un CDN. La [procedencia, revisión fijada, licencia y sumas de integridad](assets/fonts/README.md) acompañan los archivos; el texto conserva una fuente alternativa durante la carga.
+La presentación usa una composición minimalista oscura con acentos cian y **Fira Code Nerd Font** autoalojada, en regular y negrita. No exige instalar fuentes ni usa un CDN. La [procedencia, revisión fijada, licencia y sumas de integridad](assets/fonts/README.md) acompañan los archivos; el texto conserva una fuente alternativa durante la carga.
 
 ## Autor y contacto
 
