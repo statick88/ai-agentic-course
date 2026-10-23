@@ -7,6 +7,7 @@
   <meta name="author" content="Diego Medardo Saavedra García">
   <title>De token a agente | Curso de IA</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/timeline.css">
 </head>
 <body>
   <a class="skip-link" href="#course">Saltar al curso</a>
@@ -33,95 +34,27 @@
     </details>
 
     <section class="slides" aria-label="Diapositivas del curso">
-      <article class="slide" id="m1-bienvenida">
+      <article class="slide timeline-slide" id="m1-bienvenida">
         <p class="kicker">MÓDULO 01 · HISTORIA Y RECORRIDO</p>
-        <h2>La IA agéntica es un capítulo reciente de una historia mucho más larga.</h2>
-        <p>Objetivos: situar hitos sin buscar un “primer paper” universal; conectar símbolos, aprendizaje, modelos de lenguaje y sistemas actuales; llegar con un mapa conceptual a las prácticas de desarrollo.</p>
-        <figure class="timeline">
-          <span>fundamentos</span><span>aprendizaje</span><span>LLM</span><span>agentes</span>
-          <figcaption>Recorrido del curso: historia → conceptos → LLM → agentes → métodos → ecosistema.</figcaption>
+        <h2>Historia de la IA: de neuronas lógicas a sistemas de IA agéntica.</h2>
+        <p>Hitos y continuidades: reglas, aprendizaje, LLM y sistemas compuestos.</p>
+        <figure class="history-timeline" aria-labelledby="history-caption">
+          <ol class="timeline-events">
+            <li><time datetime="1943">1943</time><h3>Neuronas lógicas</h3><details><summary>Contexto y fuente</summary><p>McCulloch y Pitts conectaron actividad neuronal idealizada y lógica computable: un antecedente relevante, no el origen único de la disciplina. <a href="https://doi.org/10.1007/BF02478259">Fuente primaria (DOI)</a>.</p></details></li>
+            <li><time datetime="1950">1950</time><h3>Pregunta de Turing</h3><details><summary>Contexto y fuente</summary><p>El “juego de imitación” abrió una pregunta operacional sobre máquinas y pensamiento; no es una prueba definitiva de comprensión o conciencia. <a href="https://academic.oup.com/mind/article/LIX/236/433/986238">“Computing Machinery and Intelligence”</a>.</p></details></li>
+            <li><time datetime="1955">1955–1956</time><h3>Dartmouth</h3><details><summary>Contexto y fuente</summary><p>La propuesta de 1955 y el encuentro de 1956 consolidaron el nombre “artificial intelligence”: un punto de organización, no un único “primer paper”. <a href="https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html">Documentos de Dartmouth</a>.</p></details></li>
+            <li><time datetime="1958">1958</time><h3>Perceptrón</h3><details><summary>Contexto y fuente</summary><p>Popularizó aprender una frontera de clasificación desde ejemplos; sus límites conocidos impulsaron investigación posterior. <a href="https://doi.org/10.1037/h0042519">Rosenblatt, “The Perceptron”</a>.</p></details></li>
+            <li><time datetime="1970">1970–1980</time><h3>Reglas e inviernos</h3><details><summary>Contexto y fuente</summary><p>Los enfoques simbólicos y sistemas expertos hicieron explícito el conocimiento; los inviernos de IA enfriaron promesas sin resultados sostenibles. MYCIN ilustra reglas útiles en dominios delimitados y costosas de mantener. <a href="https://pubmed.ncbi.nlm.nih.gov/7110796/">Revisión de MYCIN</a>.</p></details></li>
+            <li><time datetime="1986">1986</time><h3>Retropropagación</h3><details><summary>Contexto y fuente</summary><p>El influyente artículo de 1986 ayudó a hacer más práctico entrenar redes multicapa; no fue el origen exclusivo de la idea. <a href="https://www.nature.com/articles/323533a0">Artículo en Nature</a>.</p></details></li>
+            <li><time datetime="1997">1997</time><h3>Deep Blue</h3><details><summary>Contexto y fuente</summary><p>Venció a Kasparov bajo reglas y objetivos de ajedrez: rendimiento específico extraordinario, no inteligencia general. <a href="https://www.ibm.com/history/deep-blue">Historia de IBM</a>.</p></details></li>
+            <li><time datetime="2012">2012</time><h3>AlexNet</h3><details><summary>Contexto y fuente</summary><p>Mostró el impacto de redes profundas, datos y aceleración en visión; también visibilizó costos de cómputo y datos. <a href="https://dl.acm.org/doi/10.1145/3065386">Artículo de AlexNet</a>.</p></details></li>
+            <li><time datetime="2017">2017</time><h3>Transformer</h3><details><summary>Contexto y fuente</summary><p>La atención pasó a ser central para modelar secuencias e influyó en los modelos de lenguaje modernos. <a href="https://arxiv.org/abs/1706.03762">“Attention Is All You Need”</a>.</p></details></li>
+            <li><time datetime="2018">2018–2022</time><h3>Expansión de LLM</h3><details><summary>Contexto y fuente</summary><p>La escala amplió capacidades generativas y necesidades de evaluación y control; no garantiza veracidad ni comprensión. <a href="https://arxiv.org/abs/2005.14165">GPT-3</a>.</p></details></li>
+            <li><time datetime="2022">2022</time><h3>ReAct y sistemas</h3><details><summary>Contexto y fuente</summary><p>ReAct articuló razonamiento y acciones para usar herramientas. Los sistemas agénticos integran modelo, memoria, herramientas y controles: integración y diseño operativo, no la invención reciente de los agentes. <a href="https://arxiv.org/abs/2210.03629">Artículo ReAct</a>.</p></details></li>
+          </ol>
+          <figcaption id="history-caption">Cada marcador es una contribución: las ideas anteriores no desaparecen.</figcaption>
         </figure>
-        <details><summary>Nota de estudio</summary><p>Es un curso introductorio e independiente; la herramienta propone y la persona conserva criterio y responsabilidad.</p></details>
-      </article>
-
-      <article class="slide" id="m1-1943">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1943</p>
-        <h2>McCulloch y Pitts propusieron en 1943 un modelo lógico de neuronas artificiales.</h2>
-        <p>Su trabajo conectó actividad neuronal idealizada y lógica computable; es un antecedente relevante, no el origen único de toda la disciplina.</p>
-        <p><a href="https://doi.org/10.1007/BF02478259">Leer la fuente primaria (DOI)</a></p>
-      </article>
-
-      <article class="slide" id="m1-1950">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1950</p>
-        <h2>Turing planteó una pregunta operacional sobre máquinas y pensamiento.</h2>
-        <p>El “juego de imitación” estimuló debate filosófico y técnico; no es una prueba definitiva de comprensión o conciencia.</p>
-        <p><a href="https://academic.oup.com/mind/article/LIX/236/433/986238">Leer “Computing Machinery and Intelligence”</a></p>
-      </article>
-
-      <article class="slide" id="m1-dartmouth">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1955–1956</p>
-        <h2>La propuesta de Dartmouth y su encuentro consolidaron el nombre “artificial intelligence”.</h2>
-        <p>Fue un punto de organización del campo, no un único “primer paper” que agote sus orígenes.</p>
-        <figure class="diagram"><span>investigadores</span><b>→</b><span>propuesta</span><b>→</b><span>programa de investigación</span></figure>
-        <p><a href="https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html">Consultar documentos de Dartmouth</a></p>
-      </article>
-
-      <article class="slide" id="m1-perceptron">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1958</p>
-        <h2>El perceptrón popularizó la idea de aprender una frontera de clasificación desde ejemplos.</h2>
-        <p>Fue influyente para redes neuronales tempranas, con límites conocidos que impulsaron nuevas investigaciones.</p>
-      </article>
-
-      <article class="slide" id="m1-simbolica">
-        <h2>Los enfoques simbólicos representaron conocimiento con reglas explícitas.</h2>
-        <p>Sistemas expertos como MYCIN ilustraron reglas especializadas: útiles en un dominio delimitado, costosas de mantener fuera de él.</p>
-        <pre><code>SI fiebre Y cultivo=X → considerar hipótesis
-# una regla no sustituye diagnóstico profesional</code></pre>
-      </article>
-
-      <article class="slide" id="m1-inviernos">
-        <h2>Los inviernos de IA muestran que promesas amplias sin resultados sostenibles reducen apoyo.</h2>
-        <p>Financiación, cómputo, datos y expectativas cambiaron el ritmo del campo. La lección es calibrar afirmaciones con evidencia y condiciones.</p>
-        <details><summary>Autochequeo: ¿por qué importa?</summary><p><strong>Respuesta:</strong> ayuda a evaluar anuncios actuales sin convertir un avance local en una promesa universal.</p></details>
-      </article>
-
-      <article class="slide" id="m1-backprop">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1986</p>
-        <h2>El influyente artículo de 1986 sobre retropropagación facilitó entrenar redes multicapa.</h2>
-        <p>No fue el origen exclusivo de la idea, pero ayudó a hacer más práctica la actualización de pesos en redes con capas internas.</p>
-      </article>
-
-      <article class="slide" id="m1-deepblue">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1997</p>
-        <h2>Deep Blue venció a Kasparov bajo reglas y objetivos definidos de ajedrez.</h2>
-        <p>El hito muestra rendimiento específico extraordinario, no una medida completa de inteligencia general.</p>
-      </article>
-
-      <article class="slide" id="m1-alexnet">
-        <p class="kicker">LÍNEA DEL TIEMPO · 2012</p>
-        <h2>AlexNet mostró el impacto conjunto de redes profundas, datos y aceleración en visión.</h2>
-        <p>Su éxito en ImageNet impulsó el aprendizaje profundo, con costos computacionales y de datos que también deben considerarse.</p>
-      </article>
-
-      <article class="slide" id="m1-transformers">
-        <p class="kicker">LÍNEA DEL TIEMPO · 2017</p>
-        <h2>Los transformers hicieron central la atención para modelar secuencias.</h2>
-        <p>“Attention Is All You Need” describió una arquitectura que influyó en los modelos de lenguaje modernos.</p>
-        <figure class="diagram"><span>tokens</span><b>→</b><span>atención</span><b>→</b><span>siguiente token</span></figure>
-        <p><a href="https://arxiv.org/abs/1706.03762">Leer el artículo de transformers</a></p>
-      </article>
-
-      <article class="slide" id="m1-react">
-        <p class="kicker">LÍNEA DEL TIEMPO · 2022</p>
-        <h2>ReAct articuló razonamiento y acciones como patrón para usar herramientas.</h2>
-        <p>Alternar observación, razonamiento y acción no convierte automáticamente a un modelo en un agente confiable.</p>
-        <p><a href="https://arxiv.org/abs/2210.03629">Leer el artículo ReAct</a></p>
-      </article>
-
-      <article class="slide" id="m1-agentica">
-        <p class="kicker">LÍNEA DEL TIEMPO · ERA ACTUAL</p>
-        <h2>La era agéntica integra modelos, herramientas, memoria y controles en bucles de trabajo.</h2>
-        <p>Los sistemas actuales combinan componentes con distintos riesgos: el avance es de integración y diseño operativo, no la invención reciente de toda noción de agente.</p>
+        <details><summary>Nota de estudio</summary><p>Objetivo ampliado: reconocer continuidades entre reglas, aprendizaje y modelos de lenguaje; distinguir hitos de promesas; y situar los sistemas actuales como integración de componentes. Esta cronología no busca un “primer paper” universal: ayuda a evaluar anuncios actuales con evidencia, condiciones y límites. La herramienta propone; la persona conserva criterio y responsabilidad.</p></details>
       </article>
 
       <article class="slide" id="m2-fundamentos">

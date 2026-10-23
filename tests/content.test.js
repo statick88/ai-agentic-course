@@ -19,12 +19,24 @@ test('el curso conserva contenido semántico y accesible sin JavaScript', () => 
   assert.match(html, /<aside class="source-access"/);
 });
 
-test('la ruta pedagógica comienza por la historia y conserva el orden de módulos', () => {
-  const order = ['m1-bienvenida', 'm1-1943', 'm2-fundamentos', 'm3-llm', 'm4-agentes', 'm5-metodos', 'm6-ecosistema'];
+test('la historia es una única línea del tiempo antes de fundamentos', () => {
+  const order = ['m1-bienvenida', 'm2-fundamentos', 'm3-llm', 'm4-agentes', 'm5-metodos', 'm6-ecosistema'];
   for (let index = 1; index < order.length; index += 1) {
     assert.ok(positionOf(order[index - 1]) < positionOf(order[index]), `${order[index - 1]} precede a ${order[index]}`);
   }
-  assert.match(html, /MÓDULO 01 · HISTORIA Y RECORRIDO/);
+
+  const history = html.match(/<article class="slide timeline-slide" id="m1-bienvenida">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(history, 'la historia permanece anclada en m1-bienvenida');
+  assert.equal((html.match(/<article class="[^"]*\bslide\b[^"]*" id="m1-/g) || []).length, 1);
+  for (const milestone of ['1943', 'McCulloch', 'Pitts', '1950', 'Turing', '1955', '1956', 'Dartmouth', '1958', 'perceptrón', 'simbólicos', 'sistemas expertos', 'inviernos', '1986', 'retropropagación', '1997', 'Deep Blue', '2012', 'AlexNet', '2017', 'Transformer', '2018–2022', 'LLM', '2022', 'ReAct', 'agéntica']) {
+    assert.match(history, new RegExp(milestone, 'i'));
+  }
+  for (const source of ['10.1007/BF02478259', 'academic.oup.com/mind', 'dartmouth', '1706.03762', '2210.03629']) {
+    assert.match(history, new RegExp(source, 'i'));
+  }
+  assert.match(history, /no fue el origen exclusivo/i);
+  assert.match(history, /no la invención reciente/i);
+  assert.doesNotMatch(html, /id="m1-(1943|1950|dartmouth|perceptron|simbolica|inviernos|backprop|deepblue|alexnet|transformers|react|agentica)"/);
 });
 
 test('enseña las siete fases ODD oficiales y separa SDD, ODD y RDD', () => {
@@ -37,7 +49,7 @@ test('enseña las siete fases ODD oficiales y separa SDD, ODD y RDD', () => {
 });
 
 test('el contenido cubre hitos, aprendizaje profundo y límites operativos', () => {
-  for (const term of ['McCulloch', 'Turing', 'Dartmouth', '1958', '1986', 'transformers', 'ReAct', 'MCP', 'Engram', 'deep learning']) {
+  for (const term of ['McCulloch', 'Turing', 'Dartmouth', '1958', '1986', 'Transformer', 'ReAct', 'MCP', 'Engram', 'deep learning']) {
     assert.match(html, new RegExp(term, 'i'));
   }
   assert.match(html, /no concede permisos/i);

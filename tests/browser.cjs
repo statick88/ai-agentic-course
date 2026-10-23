@@ -50,7 +50,13 @@ const timeout = setTimeout(() => { console.error('Browser check timeout'); brows
   await command('Page.enable');
   await command('Page.navigate', { url: `file://${root}/index.html` });
   await evaluate(`new Promise(resolve => { if (document.readyState === 'complete') resolve(); else window.addEventListener('load', resolve, {once:true}); })`);
-  assert.equal(await evaluate('document.querySelectorAll(".slide").length'), 41);
+  await evaluate('document.fonts.ready');
+  assert.equal(await evaluate(`document.fonts.load('400 16px "Fira Code Nerd Font"').then(faces => faces.length)`), 1);
+  assert.equal(await evaluate(`document.fonts.load('700 16px "Fira Code Nerd Font"').then(faces => faces.length)`), 1);
+  assert.match(await evaluate('getComputedStyle(document.body).fontFamily'), /Fira Code Nerd Font/);
+  const slideCount = await evaluate('document.querySelectorAll(".slide").length');
+  assert.equal(await evaluate(`document.querySelectorAll('.slide[id^="m1-"]').length`), 1);
+  assert.equal(await evaluate('document.querySelectorAll("#m1-bienvenida .history-timeline .timeline-events > li").length'), 11);
   assert.equal(await evaluate('document.querySelector(".slide.is-active").id'), 'm1-bienvenida');
   assert.equal(await evaluate('document.querySelector(".module-menu").open'), false);
   assert.equal(await evaluate('Array.from(document.querySelectorAll(".slide.is-active > .fragment[hidden]"), node => getComputedStyle(node).display).every(display => display === "none")'), true);
@@ -63,8 +69,18 @@ const timeout = setTimeout(() => { console.error('Browser check timeout'); brows
   await evaluate('document.querySelector("[data-action=next]").click()');
   await evaluate('document.querySelector("[data-action=next]").click()');
   assert.equal(await evaluate('document.querySelectorAll(".slide.is-active > .fragment:not([hidden])").length'), 3);
+  await command('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
+  const desktopTimeline = await evaluate(`new Promise(resolve => requestAnimationFrame(() => {
+    const slide = document.querySelector('#m1-bienvenida');
+    const heading = slide.querySelector('h2').getBoundingClientRect();
+    const lastEvent = slide.querySelector('.timeline-events > li:last-child').getBoundingClientRect();
+    const bounds = slide.getBoundingClientRect();
+    resolve({ headingTop: heading.top, lastEventBottom: lastEvent.bottom, slideTop: bounds.top, slideBottom: bounds.bottom });
+  }))`);
+  assert.ok(desktopTimeline.headingTop >= desktopTimeline.slideTop, JSON.stringify(desktopTimeline));
+  assert.ok(desktopTimeline.lastEventBottom <= desktopTimeline.slideBottom, JSON.stringify(desktopTimeline));
   await evaluate('document.querySelector("[data-action=next]").click()');
-  assert.equal(await evaluate('document.querySelector("#slide-counter").textContent'), 'Diapositiva 2 / 41');
+  assert.equal(await evaluate('document.querySelector("#slide-counter").textContent'), `Diapositiva 2 / ${slideCount}`);
   await command('Input.dispatchKeyEvent', { type: 'keyDown', key: 'ArrowLeft', code: 'ArrowLeft', windowsVirtualKeyCode: 37 });
   await command('Input.dispatchKeyEvent', { type: 'keyUp', key: 'ArrowLeft', code: 'ArrowLeft', windowsVirtualKeyCode: 37 });
   assert.equal(await evaluate('document.querySelector(".slide.is-active").id'), 'm1-bienvenida');
@@ -72,6 +88,17 @@ const timeout = setTimeout(() => { console.error('Browser check timeout'); brows
   await command('Input.dispatchKeyEvent', { type: 'keyDown', key: 'ArrowLeft', code: 'ArrowLeft', windowsVirtualKeyCode: 37 });
   await command('Input.dispatchKeyEvent', { type: 'keyUp', key: 'ArrowLeft', code: 'ArrowLeft', windowsVirtualKeyCode: 37 });
   assert.equal(await evaluate('document.querySelectorAll(".slide.is-active > .fragment:not([hidden])").length'), 2);
+  await command('Emulation.setDeviceMetricsOverride', { width: 320, height: 900, deviceScaleFactor: 1, mobile: false });
+  const timelineLayout = await evaluate(`new Promise(resolve => requestAnimationFrame(() => {
+    const slide = document.querySelector('#m1-bienvenida');
+    const timeline = slide.querySelector('.history-timeline');
+    const lastEvent = timeline.querySelector('.timeline-events > li:last-child');
+    resolve({ scrollWidth: document.documentElement.scrollWidth, viewportWidth: innerWidth, slideOverflow: getComputedStyle(slide).overflowY, timelineWidth: timeline.getBoundingClientRect().width, lastBottom: lastEvent.offsetTop + lastEvent.offsetHeight, slideScrollHeight: slide.scrollHeight });
+  }))`);
+  assert.ok(timelineLayout.scrollWidth <= timelineLayout.viewportWidth, JSON.stringify(timelineLayout));
+  assert.equal(timelineLayout.slideOverflow, 'auto');
+  assert.ok(timelineLayout.timelineWidth <= timelineLayout.viewportWidth, JSON.stringify(timelineLayout));
+  assert.ok(timelineLayout.lastBottom <= timelineLayout.slideScrollHeight, JSON.stringify(timelineLayout));
   await evaluate('document.querySelector("#read-all").click()');
   assert.equal(await evaluate('document.querySelectorAll(".fragment[hidden]").length'), 0);
   await evaluate('document.querySelector("#read-all").click()');
@@ -79,9 +106,9 @@ const timeout = setTimeout(() => { console.error('Browser check timeout'); brows
   assert.equal(await evaluate('document.querySelectorAll(".slide.is-active > .fragment:not([hidden])").length'), 2);
   await command('Input.dispatchKeyEvent', { type: 'keyDown', key: 'End', code: 'End', windowsVirtualKeyCode: 35 });
   await command('Input.dispatchKeyEvent', { type: 'keyUp', key: 'End', code: 'End', windowsVirtualKeyCode: 35 });
-  assert.equal(await evaluate('document.querySelector("#slide-counter").textContent'), 'Diapositiva 41 / 41');
+  assert.equal(await evaluate('document.querySelector("#slide-counter").textContent'), `Diapositiva ${slideCount} / ${slideCount}`);
   await evaluate('document.querySelector("#read-all").click()');
-  assert.equal(await evaluate('document.querySelectorAll(".slide[aria-hidden=false]").length'), 41);
+  assert.equal(await evaluate('document.querySelectorAll(".slide[aria-hidden=false]").length'), slideCount);
   assert.equal(await evaluate('document.querySelector("#read-all").getAttribute("aria-pressed")'), 'true');
   await evaluate('document.querySelector("#read-all").click()');
   assert.equal(await evaluate('document.querySelectorAll(".slide[aria-hidden=false]").length'), 1);
@@ -110,5 +137,5 @@ const timeout = setTimeout(() => { console.error('Browser check timeout'); brows
     assert.ok(layout.height > 200, JSON.stringify(layout));
   }
   assert.deepEqual(errors, []);
-  console.log('PASS: 41 slides; progressive arrows/buttons; real fragment visibility; read-all retention/accessibility; module/hash focus; animations/reduced motion/print; exact ODD phases; no overlap/overflow at 320,390,768,1440; no runtime exceptions.');
+  console.log(`PASS: ${slideCount} slides; one semantic history timeline; loaded regular/bold Fira Code Nerd Font; progressive arrows/buttons; real fragment visibility; read-all retention/accessibility; module/hash focus; animations/reduced motion/print; exact ODD phases; no overlap/overflow at 320,390,768,1440; no runtime exceptions.`);
 })().catch(error => { console.error(error); process.exitCode = 1; }).finally(() => { clearTimeout(timeout); browser.kill(); });
