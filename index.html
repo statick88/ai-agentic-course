@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curso introductorio independiente sobre IA y sistemas agénticos.">
+  <title>De token a agente | Curso de IA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#course">Saltar al curso</a>
+  <header class="topbar">
+    <p class="eyebrow">CURSO INDEPENDIENTE · IA / SISTEMAS AGÉNTICOS</p>
+    <h1>De token a agente</h1>
+    <p class="lede">Una ruta histórica y práctica para comprender antes de automatizar.</p>
+    <a class="source-link" href="SOURCES.md">Fuentes</a>
+  </header>
+
+  <main id="course" tabindex="-1">
+    <noscript><p class="notice">JavaScript es opcional: el contenido completo permanece disponible para lectura continua.</p></noscript>
+    <details class="module-menu">
+      <summary>Índice de módulos</summary>
+      <nav class="module-index" aria-label="Módulos del curso">
+        <a href="#m1-bienvenida">01 Historia</a>
+        <a href="#m2-fundamentos">02 Fundamentos</a>
+        <a href="#m3-llm">03 LLM</a>
+        <a href="#m4-agentes">04 Agentes</a>
+        <a href="#m5-metodos">05 Métodos</a>
+        <a href="#m6-ecosistema">06 Ecosistema</a>
+        <a href="SOURCES.md">Fuentes y lecturas</a>
+      </nav>
+    </details>
+
+    <section class="slides" aria-label="Diapositivas del curso">
+      <article class="slide" id="m1-bienvenida">
+        <p class="kicker">MÓDULO 01 · HISTORIA Y RECORRIDO</p>
+        <h2>La IA agéntica es un capítulo reciente de una historia mucho más larga.</h2>
+        <p>Objetivos: situar hitos sin buscar un “primer paper” universal; conectar símbolos, aprendizaje, modelos de lenguaje y sistemas actuales; llegar con un mapa conceptual a las prácticas de desarrollo.</p>
+        <figure class="timeline">
+          <span>fundamentos</span><span>aprendizaje</span><span>LLM</span><span>agentes</span>
+          <figcaption>Recorrido del curso: historia → conceptos → LLM → agentes → métodos → ecosistema.</figcaption>
+        </figure>
+        <details><summary>Nota de estudio</summary><p>Es un curso introductorio e independiente; la herramienta propone y la persona conserva criterio y responsabilidad.</p></details>
+      </article>
+
+      <article class="slide" id="m1-1943">
+        <p class="kicker">LÍNEA DEL TIEMPO · 1943</p>
+        <h2>McCulloch y Pitts propusieron en 1943 un modelo lógico de neuronas artificiales.</h2>
+        <p>Su trabajo conectó actividad neuronal idealizada y lógica computable; es un antecedente relevante, no el origen único de toda la disciplina.</p>
+        <p><a href="https://doi.org/10.1007/BF02478259">Leer la fuente primaria (DOI)</a></p>
+      </article>
+
+      <article class="slide" id="m1-1950">
+        <p class="kicker">LÍNEA DEL TIEMPO · 1950</p>
+        <h2>Turing planteó una pregunta operacional sobre máquinas y pensamiento.</h2>
+        <p>El “juego de imitación” estimuló debate filosófico y técnico; no es una prueba definitiva de comprensión o conciencia.</p>
+        <p><a href="https://academic.oup.com/mind/article/LIX/236/433/986238">Leer “Computing Machinery and Intelligence”</a></p>
+      </article>
+
+      <article class="slide" id="m1-dartmouth">
+        <p class="kicker">LÍNEA DEL TIEMPO · 1955–1956</p>
+        <h2>La propuesta de Dartmouth y su encuentro consolidaron el nombre “artificial intelligence”.</h2>
+        <p>Fue un punto de organización del campo, no un único “primer paper” que agote sus orígenes.</p>
+        <figure class="diagram"><span>investigadores</span><b>→</b><span>propuesta</span><b>→</b><span>programa de investigación</span></figure>
+        <p><a href="https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html">Consultar documentos de Dartmouth</a></p>
+      </article>
+
+      <article class="slide" id="m1-perceptron">
+        <p class="kicker">LÍNEA DEL TIEMPO · 1958</p>
+        <h2>El perceptrón popularizó la idea de aprender una frontera de clasificación desde ejemplos.</h2>
+        <p>Fue influyente para redes neuronales tempranas, con límites conocidos que impulsaron nuevas investigaciones.</p>
+      </article>
+
+      <article class="slide" id="m1-simbolica">
+        <h2>Los enfoques simbólicos representaron conocimiento con reglas explícitas.</h2>
+        <p>Sistemas expertos como MYCIN ilustraron reglas especializadas: útiles en un dominio delimitado, costosas de mantener fuera de él.</p>
+        <pre><code>SI fiebre Y cultivo=X → considerar hipótesis
+# una regla no sustituye diagnóstico profesional</code></pre>
+      </article>
+
+      <article class="slide" id="m1-inviernos">
+        <h2>Los inviernos de IA muestran que promesas amplias sin resultados sostenibles reducen apoyo.</h2>
+        <p>Financiación, cómputo, datos y expectativas cambiaron el ritmo del campo. La lección es calibrar afirmaciones con evidencia y condiciones.</p>
+        <details><summary>Autochequeo: ¿por qué importa?</summary><p><strong>Respuesta:</strong> ayuda a evaluar anuncios actuales sin convertir un avance local en una promesa universal.</p></details>
+      </article>
+
+      <article class="slide" id="m1-backprop">
+        <p class="kicker">LÍNEA DEL TIEMPO · 1986</p>
+        <h2>El influyente artículo de 1986 sobre retropropagación facilitó entrenar redes multicapa.</h2>
+        <p>No fue el origen exclusivo de la idea, pero ayudó a hacer más práctica la actualización de pesos en redes con capas internas.</p>
+      </article>
+
+      <article class="slide" id="m1-deepblue">
+        <p class="kicker">LÍNEA DEL TIEMPO · 1997</p>
+        <h2>Deep Blue venció a Kasparov bajo reglas y objetivos definidos de ajedrez.</h2>
+        <p>El hito muestra rendimiento específico extraordinario, no una medida completa de inteligencia general.</p>
+      </article>
+
+      <article class="slide" id="m1-alexnet">
+        <p class="kicker">LÍNEA DEL TIEMPO · 2012</p>
+        <h2>AlexNet mostró el impacto conjunto de redes profundas, datos y aceleración en visión.</h2>
+        <p>Su éxito en ImageNet impulsó el aprendizaje profundo, con costos computacionales y de datos que también deben considerarse.</p>
+      </article>
+
+      <article class="slide" id="m1-transformers">
+        <p class="kicker">LÍNEA DEL TIEMPO · 2017</p>
+        <h2>Los transformers hicieron central la atención para modelar secuencias.</h2>
+        <p>“Attention Is All You Need” describió una arquitectura que influyó en los modelos de lenguaje modernos.</p>
+        <figure class="diagram"><span>tokens</span><b>→</b><span>atención</span><b>→</b><span>siguiente token</span></figure>
+        <p><a href="https://arxiv.org/abs/1706.03762">Leer el artículo de transformers</a></p>
+      </article>
+
+      <article class="slide" id="m1-react">
+        <p class="kicker">LÍNEA DEL TIEMPO · 2022</p>
+        <h2>ReAct articuló razonamiento y acciones como patrón para usar herramientas.</h2>
+        <p>Alternar observación, razonamiento y acción no convierte automáticamente a un modelo en un agente confiable.</p>
+        <p><a href="https://arxiv.org/abs/2210.03629">Leer el artículo ReAct</a></p>
+      </article>
+
+      <article class="slide" id="m1-agentica">
+        <p class="kicker">LÍNEA DEL TIEMPO · ERA ACTUAL</p>
+        <h2>La era agéntica integra modelos, herramientas, memoria y controles en bucles de trabajo.</h2>
+        <p>Los sistemas actuales combinan componentes con distintos riesgos: el avance es de integración y diseño operativo, no la invención reciente de toda noción de agente.</p>
+      </article>
+
+      <article class="slide" id="m2-fundamentos">
+        <p class="kicker">MÓDULO 02 · FUNDAMENTOS</p>
+        <h2>Comprender IA evita confundir una interfaz con inteligencia.</h2>
+        <p>Objetivos: distinguir IA, ML, aprendizaje profundo, IA generativa y LLM; reconocer límites; iniciar el ejemplo continuo de un cuestionario Python.</p>
+        <figure class="diagram"><span>problema</span><b>→</b><span>modelo</span><b>→</b><span>respuesta</span><b>→</b><span>verificación humana</span></figure>
+      </article>
+
+      <article class="slide" id="m2-prerrequisitos">
+        <h2>Una pregunta precisa es el primer control de calidad.</h2>
+        <p>No hace falta programar para empezar; sí conviene separar hecho, instrucción, ejemplo y resultado esperado.</p>
+        <pre><code>Objetivo: practicar listas en Python
+Evidencia: 3 preguntas respondidas y explicadas</code></pre>
+        <details><summary>Autochequeo: ¿qué falta?</summary><p><strong>Respuesta:</strong> criterios para decidir si una respuesta es correcta, no solo una petición amplia.</p></details>
+      </article>
+
+      <article class="slide" id="m2-ia">
+        <h2>La IA reúne técnicas para realizar tareas asociadas al razonamiento o la percepción.</h2>
+        <p>No es una sola tecnología ni garantiza comprensión humana. Puede clasificar, predecir, buscar, traducir o generar según su diseño.</p>
+      </article>
+
+      <article class="slide" id="m2-categorias">
+        <h2>ANI es real; AGI y ASI son categorías hipotéticas, no capacidades demostradas universales.</h2>
+        <p>La IA estrecha se optimiza para dominios delimitados. “AGI” y “ASI” describen ideas de alcance general o superior y requieren cautela.</p>
+        <details><summary>Autochequeo: ¿un chatbot actual es AGI?</summary><p><strong>Respuesta:</strong> no se sigue de que converse bien; una demostración localizada no prueba capacidad general autónoma.</p></details>
+      </article>
+
+      <article class="slide" id="m2-relaciones">
+        <h2>ML aprende patrones; deep learning usa redes con capas; la IA generativa y los LLM son aplicaciones especializadas.</h2>
+        <figure class="diagram three"><span>IA<br>técnicas para tareas</span><span>ML → deep learning<br>patrones → redes multicapa</span><span>generativa → LLM<br>salidas → texto</span><figcaption>Las categorías se relacionan, pero ninguna etiqueta garantiza exactitud ni comprensión.</figcaption></figure>
+        <p>Un LLM es un tipo de modelo generativo de lenguaje; no toda IA generativa es un LLM y no todo ML es deep learning.</p>
+      </article>
+
+      <article class="slide" id="m2-ml">
+        <h2>El aprendizaje automático ajusta un modelo a patrones observados.</h2>
+        <p>En el cuestionario, un sistema podría estimar qué ejercicio proponer según errores previos; eso no equivale a saber por qué aprende cada estudiante.</p>
+      </article>
+
+      <article class="slide" id="m2-generativa">
+        <h2>La IA generativa produce nuevas secuencias condicionadas por una entrada.</h2>
+        <p>Texto, código, imagen o audio pueden ser salidas. Generar una pregunta Python plausible no demuestra que su solución sea correcta.</p>
+      </article>
+
+      <article class="slide" id="m3-llm">
+        <p class="kicker">MÓDULO 03 · LLM</p>
+        <h2>Un LLM predice continuaciones de tokens dentro de un contexto finito.</h2>
+        <p>Objetivos: explicar token, entrenamiento, inferencia, contexto y alucinación; diseñar revisión para el cuestionario Python.</p>
+      </article>
+
+      <article class="slide" id="m3-tokens">
+        <h2>Los tokens son unidades que el modelo procesa, no siempre palabras completas.</h2>
+        <p>Una solicitud se fragmenta, se representa y se usa para estimar la siguiente unidad. Esto explica por qué longitud y redacción importan.</p>
+      </article>
+
+      <article class="slide" id="m3-entrenamiento">
+        <h2>El entrenamiento ajusta parámetros con datos; la inferencia usa esos parámetros.</h2>
+        <p>Pedir un ejercicio es inferencia, no una actualización inmediata de los pesos del modelo.</p>
+      </article>
+
+      <article class="slide" id="m3-contexto">
+        <h2>El contexto limita qué información puede considerar una respuesta en una interacción.</h2>
+        <pre><code>Nivel: principiante
+Tema: listas
+Pide: pregunta, solución y explicación breve</code></pre>
+        <p>Un contexto largo tampoco garantiza que cada detalle sea seguido perfectamente.</p>
+      </article>
+
+      <article class="slide" id="m3-limites">
+        <h2>Una alucinación es una salida plausible que no está respaldada de forma fiable.</h2>
+        <p>Los LLM pueden errar hechos, código, citas o cálculos. Verifique fuentes, ejecute pruebas y no delegue decisiones de alto impacto sin controles.</p>
+        <details><summary>Autochequeo: ¿respuesta fluida = respuesta cierta?</summary><p><strong>Respuesta:</strong> no; la fluidez lingüística no es evidencia independiente.</p></details>
+      </article>
+
+      <article class="slide" id="m4-agentes">
+        <p class="kicker">MÓDULO 04 · AGENTES</p>
+        <h2>Un agente combina modelo, estado, herramientas y una política de ejecución.</h2>
+        <p>Objetivos: separar workflow y agente; entender harness, skills, MCP y orquestación con límites claros.</p>
+      </article>
+
+      <article class="slide" id="m4-workflows">
+        <h2>Un workflow fija pasos; un agente decide próximos pasos dentro de límites definidos.</h2>
+        <figure class="diagram split"><span>workflow<br>validar → generar → revisar</span><span>agente<br>observar → decidir → actuar → comprobar</span><figcaption>Para el quiz, un workflow suele bastar si las reglas son estables.</figcaption></figure>
+      </article>
+
+      <article class="slide" id="m4-harness">
+        <h2>El harness encuadra al modelo con contexto, herramientas y guardas.</h2>
+        <p>“Hardness” aquí se interpreta como <em>harness</em>: no es una capacidad mágica, sino diseño de límites, permisos y retroalimentación.</p>
+        <details><summary>Autochequeo: ¿el harness concede permisos?</summary><p><strong>Respuesta:</strong> no por sí mismo; los permisos deben ser definidos y aplicados por el sistema.</p></details>
+      </article>
+
+      <article class="slide" id="m4-skills">
+        <h2>Una skill aporta instrucciones y procedimientos reutilizables para una tarea delimitada.</h2>
+        <p>Una skill de revisión puede exigir ejecutar el quiz, explicar errores y citar fuentes. No reemplaza juicio ni autorización humana.</p>
+      </article>
+
+      <article class="slide" id="m4-mcp">
+        <h2>MCP estandariza cómo un cliente descubre y usa capacidades externas; no concede permisos.</h2>
+        <p>El protocolo no convierte una herramienta en segura: identidad, autorización, validación y alcance siguen siendo responsabilidades del sistema.</p>
+        <figure class="diagram"><span>cliente</span><b>↔</b><span>servidor MCP</span><b>↔</b><span>herramienta con controles</span></figure>
+        <p><a href="https://modelcontextprotocol.io">Consultar documentación de MCP</a></p>
+      </article>
+
+      <article class="slide" id="m4-orquestador">
+        <h2>Un orquestador coordina tareas, estado y evidencia entre componentes.</h2>
+        <p>En el quiz: generar borrador → ejecutar ejemplos → pedir revisión → presentar evidencia. Más componentes aumentan coordinación y superficie de fallo.</p>
+      </article>
+
+      <article class="slide" id="m5-metodos">
+        <p class="kicker">MÓDULO 05 · MÉTODOS</p>
+        <h2>SDD, ODD y RDD tienen propósitos distintos para convertir intención en evidencia revisable.</h2>
+        <p>Objetivos: especificar el quiz Python, administrar incertidumbre y obtener evidencia independiente sin confundir estos métodos con una secuencia universal.</p>
+      </article>
+
+      <article class="slide" id="m5-sdd">
+        <h2>SDD significa Spec-Driven Development: empezar con una especificación y criterios de aceptación verificables.</h2>
+        <pre><code>Especificación: quiz de listas para principiantes
+Aceptación: 3 preguntas; soluciones ejecutables;
+explica cada error frecuente.</code></pre>
+        <p>Su propósito es reducir ambigüedad antes de implementar.</p>
+      </article>
+
+      <article class="slide" id="m5-odd">
+        <h2>ODD significa Organic Driven Development: adapta el esfuerzo al riesgo y a la incertidumbre.</h2>
+        <figure class="timeline seven"><span>Autorizar</span><span>Explorar</span><span>Resolver incertidumbre</span><span>Clasificar</span><span>Registrar trabajo sustancial</span><span>Implementar y verificar</span><span>Cerrar</span><figcaption>Fases oficiales descritas por la documentación de Gentle AI; no son pasos inventados ni sustituyen las decisiones humanas.</figcaption></figure>
+        <p><a href="https://github.com/Gentleman-Programming/gentle-ai/blob/main/docs/usage.md">Leer documentación ODD/RDD de Gentle AI</a></p>
+      </article>
+
+      <article class="slide" id="m5-rdd">
+        <h2>RDD significa Receipt-Driven Development: exige evidencia independiente sobre un candidato congelado.</h2>
+        <p>Una revisión externa o evidencia independiente evalúa un candidato sin cambiarlo. RDD no sustituye pruebas ni autoriza entrega, publicación o despliegue.</p>
+        <details><summary>Autochequeo: ¿una revisión RDD permite publicar?</summary><p><strong>Respuesta:</strong> no; la autorización de entrega es una decisión separada.</p></details>
+      </article>
+
+      <article class="slide" id="m6-ecosistema">
+        <p class="kicker">MÓDULO 06 · ECOSISTEMA</p>
+        <h2>El ecosistema coordina prácticas, no transfiere responsabilidad al modelo.</h2>
+        <p>Objetivos: ubicar Gentle AI, Gentle Shell y Engram sin inventar comandos, versiones o capacidades.</p>
+      </article>
+
+      <article class="slide" id="m6-libro">
+        <h2>El capítulo “De Token a Agente” conecta modelo, contexto, harness, conocimiento y patrones.</h2>
+        <p>Esta explicación original toma ese recorrido como lectura complementaria: modelo → inferencia → presupuesto de contexto → harness → conocimiento (skills y memoria) → patrones → proceso. El capítulo no se atribuye ODD ni RDD.</p>
+        <p><a href="https://the-amazing-gentleman-programming-book.vercel.app/es/book/Chapter20_From-Token-to-Agent">Leer “De Token a Agente”</a></p>
+      </article>
+
+      <article class="slide" id="m6-gentle">
+        <h2>Gentle AI documenta prácticas de desarrollo guiado, incluida la convención ODD/RDD.</h2>
+        <p>Use la documentación oficial como fuente de convenciones. La rama principal puede contener cambios no publicados; compruebe el contexto antes de adoptar una práctica.</p>
+      </article>
+
+      <article class="slide" id="m6-shell">
+        <h2>Gentle Shell se describe públicamente como un shell de desarrollo controlado, nativo de Pi.</h2>
+        <p>Su papel es encuadrar el trabajo de desarrollo; esta presentación no inventa comandos ni asume una versión instalada.</p>
+        <p><a href="https://github.com/Gentleman-Programming/gentle-shell">Abrir README de Gentle Shell</a></p>
+      </article>
+
+      <article class="slide" id="m6-engram">
+        <h2>Engram se describe públicamente como memoria persistente agnóstica al agente, distinta de los pesos del modelo.</h2>
+        <figure class="diagram split"><span>pesos del modelo<br>parámetros entrenados</span><span>memoria persistente<br>hechos o contexto guardados</span></figure>
+        <p>Guardar memoria requiere criterios de privacidad, vigencia y procedencia.</p>
+        <p><a href="https://github.com/Gentleman-Programming/engram">Abrir README de Engram</a></p>
+      </article>
+
+      <article class="slide" id="m6-cierre">
+        <h2>El criterio final es una cadena de evidencia, no una respuesta impresionante.</h2>
+        <p>Para el quiz Python: defina aceptación, genere un borrador, ejecute el código, explique resultados, revise de forma independiente y decida explícitamente qué entregar.</p>
+        <details open><summary>Chequeo final</summary><p><strong>¿Qué harás primero?</strong> Escribir un objetivo verificable y una condición de aceptación antes de pedir generación.</p></details>
+      </article>
+    </section>
+
+    <aside class="source-access" aria-label="Fuentes y lecturas">
+      <h2>Fuentes y lecturas</h2>
+      <p>Las fuentes de cada hito están enlazadas en sus diapositivas. Consulte la <a href="SOURCES.md">lista completa de fuentes y notas de atribución</a> para historia, ecosistema y preparación de publicación.</p>
+    </aside>
+  </main>
+
+  <footer class="controls" aria-label="Controles de presentación">
+    <button type="button" data-action="previous">← Anterior</button>
+    <span id="slide-counter" aria-live="polite">Lectura continua</span>
+    <button type="button" data-action="next">Siguiente →</button>
+    <button type="button" id="read-all" aria-pressed="false">Leer todo</button>
+    <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
+    <p class="key-help">Teclas: ← → · Inicio Fin · Los controles de formularios conservan sus propias teclas.</p>
+  </footer>
+  <script src="navigation.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
