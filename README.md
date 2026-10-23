@@ -41,6 +41,10 @@ CHROME_BIN="/ruta/al/ejecutable/chromium" node tests/browser.cjs
 
 Comprueba navegación, foco, enlaces internos, lectura accesible, fases ODD y ausencia de solapamiento a 320, 390, 768 y 1440 px. Abre un perfil aislado en `.verification/` (ignorado por Git). Las capturas y perfiles de comprobación no se publican. La revisión visual sigue siendo recomendable antes de publicar.
 
+## Tipografía
+
+La presentación incluye **Fira Code Nerd Font** autoalojada, en regular y negrita. No exige instalar fuentes ni usa un CDN. La [procedencia, revisión fijada, licencia y sumas de integridad](assets/fonts/README.md) acompañan los archivos; el texto conserva una fuente alternativa durante la carga.
+
 ## Autor y contacto
 
 **Diego Medardo Saavedra García** · [Sitio personal](https://statick88.github.io)

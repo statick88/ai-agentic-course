@@ -1,3 +1,19 @@
+@font-face {
+  font-family: 'Fira Code Nerd Font';
+  src: url('assets/fonts/FiraCodeNerdFont-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fira Code Nerd Font';
+  src: url('assets/fonts/FiraCodeNerdFont-Bold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   --ink: #d9f5ff;
   --muted: #8db4c4;
@@ -11,10 +27,11 @@
 }
 
 * { box-sizing: border-box; }
+code, pre, input, textarea, select { font-family: inherit; }
 html {
   background: var(--bg);
   color: var(--ink);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-family: 'Fira Code Nerd Font', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   line-height: 1.55;
 }
 body {
