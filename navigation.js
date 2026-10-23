@@ -39,5 +39,33 @@
     return createNavigationState(slideIds, target);
   }
 
-  return { createNavigationState, getSlideVisibility, navigate, resolveSlideHash };
+  function navigateProgressively(progressiveState, instruction, slideIds, fragmentCounts) {
+    if (!progressiveState || !progressiveState.state || !Array.isArray(fragmentCounts)) return progressiveState;
+    const current = progressiveState.state;
+    if (!Array.isArray(slideIds) || current.total !== slideIds.length || fragmentCounts.length !== slideIds.length) return progressiveState;
+    const fragmentCount = (index) => Math.max(0, Number.isInteger(fragmentCounts[index]) ? fragmentCounts[index] : 0);
+    const revealed = Math.min(Math.max(0, progressiveState.revealed || 0), fragmentCount(current.index));
+
+    if (instruction === 'next' && revealed < fragmentCount(current.index)) {
+      return { state: current, revealed: revealed + 1 };
+    }
+    if (instruction === 'previous' && revealed > 0) {
+      return { state: current, revealed: revealed - 1 };
+    }
+
+    const targetState = navigate(current, instruction, slideIds);
+    const directNavigation = instruction === 'home' || instruction === 'end' || (instruction && typeof instruction === 'object' && Number.isInteger(instruction.index));
+    if (targetState === current) {
+      if (directNavigation && revealed !== fragmentCount(current.index)) {
+        return { state: current, revealed: fragmentCount(current.index) };
+      }
+      return progressiveState;
+    }
+    return {
+      state: targetState,
+      revealed: instruction === 'next' ? 0 : fragmentCount(targetState.index),
+    };
+  }
+
+  return { createNavigationState, getSlideVisibility, navigate, navigateProgressively, resolveSlideHash };
 }));

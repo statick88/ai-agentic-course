@@ -113,6 +113,18 @@ summary { cursor: pointer; }
 .js .module-index { position: absolute; margin: .3rem 0 0; padding: .6rem; max-width: min(36rem, 94vw); background: var(--panel); border: 1px solid var(--line); }
 .js .slides { display: block; min-height: 0; }
 .js .slide { display: none; }
+@keyframes slide-enter-forward {
+  from { opacity: 0; transform: translateX(.8rem); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slide-enter-backward {
+  from { opacity: 0; transform: translateX(-.8rem); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes concept-reveal {
+  from { opacity: 0; transform: translateX(.5rem); }
+  to { opacity: 1; transform: translateX(0); }
+}
 .js .slide.is-active {
   display: flex;
   height: 100%;
@@ -120,7 +132,11 @@ summary { cursor: pointer; }
   overflow-y: auto;
   overscroll-behavior: contain;
   padding: clamp(1.1rem, 4vw, 4rem);
+  animation: slide-enter-forward .22s ease-out both;
 }
+.js .slide.is-active[data-direction="backward"] { animation-name: slide-enter-backward; }
+.js:not(.read-all) .fragment.is-revealed { animation: concept-reveal .2s ease-out both; }
+.js:not(.read-all) .fragment[hidden] { display: none !important; }
 .js .source-access { display: none; }
 .js .controls {
   display: flex;
@@ -162,12 +178,14 @@ summary { cursor: pointer; }
   .js .slide.is-active { justify-content: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+  *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
 @media print {
   body, .js body { display: block; overflow: visible; background: #fff; color: #000; }
   .topbar, main, .js .topbar, .js main { max-width: none; height: auto; padding: 1rem; }
   .slide, .js .slide, .js .slide.is-active { display: flex !important; height: auto; min-height: auto; overflow: visible; color: #000; background: #fff; border-color: #777; break-after: page; }
+  .js:not(.read-all) .slide > .fragment[hidden] { display: block !important; }
+  .slide, .fragment { animation: none !important; }
   .controls, .js .controls, .module-menu, .skip-link { display: none; }
   .source-access, .js .source-access { display: block; }
   .diagram span, .timeline span { border-color: #555; }

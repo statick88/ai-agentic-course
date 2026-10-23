@@ -15,10 +15,11 @@ Después visite `http://localhost:8080`.
 ## Uso y accesibilidad
 
 - Abra **Índice de módulos** para saltar a una sección o use los botones Anterior/Siguiente.
-- Los enlaces `#id-de-diapositiva` permiten abrir una diapositiva directamente.
-- Use flechas izquierda/derecha e Inicio/Fin fuera de controles interactivos, en modo diapositivas.
-- **Leer todo** cambia a un documento continuo; todas las diapositivas vuelven a ser accesibles y el contenido también funciona sin JavaScript.
-- La vista con JavaScript usa una diapositiva por viewport, con controles en flujo normal (sin superponer contenido), foco visible, movimiento reducido e interior desplazable en pantallas pequeñas.
+- En modo diapositivas, el título permanece visible; cada pulsación de **→** o **Siguiente** revela un concepto y solo después avanza. **←** o **Anterior** lo oculta y, al volver, deja completos los conceptos de la diapositiva previa.
+- Los enlaces `#id-de-diapositiva`, el índice y las teclas Inicio/Fin son navegación directa: abren la diapositiva solicitada con sus conceptos ya visibles.
+- Las flechas, Inicio/Fin no interceptan teclas de controles interactivos ni combinaciones modificadas.
+- **Leer todo** cambia a un documento continuo y muestra todos los conceptos sin perder el punto de revelación al volver. El contenido también funciona completo sin JavaScript y al imprimir.
+- La vista con JavaScript usa una diapositiva por viewport, con controles en flujo normal (sin superponer contenido), foco visible e interior desplazable en pantallas pequeñas. Las entradas y revelaciones usan una transición breve; `prefers-reduced-motion` desactiva todas las animaciones y transiciones.
 
 ## Verificación
 
