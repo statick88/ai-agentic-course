@@ -41,10 +41,10 @@ T4 | S1, S8–S10, S14–S16 | inline + independent verify | done | Public prese
 T10 | S17, S19 | delegated | done | Replaced all seven conceptual diagrams with coherent Archify artifacts and integrated them responsively. Commit: 8f8ebdc.
 T11 | S17, S18 | delegated | done | Created six Spanish episode scripts, a production format, and an accessible podcast index linked from the presentation. Commit: 9eefa6c.
 T12 | S17–S19 | inline | done | Verified presentation behavior, diagram integration, and podcast deliverables: 18 Node tests, syntax, browser regression, and diff check pass. Commits: 8f8ebdc, 9eefa6c.
-T13 | S20–S21 | delegated | done | Strengthened Spanish IA foundations and bridged LLM, RAG and agents for non-software learners. Commit: pending.
-T14 | S22 | delegated | done | Added a Spanish catalog of three laboratories with rubrics, evidence and evaluation criteria. Commit: pending.
-T15 | S23–S24 | inline | done | Added per-module review dates and an academic data/geospatial example with provenance and human-review limits. Commit: pending.
-T16 | S20–S24 | inline | done | Verified behavior, accessibility, content and all new learning materials: 21 Node tests, syntax, browser regression and diff check pass. Commit: pending.
+T13 | S20–S21 | delegated | done | Strengthened Spanish IA foundations and bridged LLM, RAG and agents for non-software learners. Commit: 406077a.
+T14 | S22 | delegated | done | Added a Spanish catalog of three laboratories with rubrics, evidence and evaluation criteria. Commit: 406077a.
+T15 | S23–S24 | inline | done | Added per-module review dates and an academic data/geospatial example with provenance and human-review limits. Commit: 406077a.
+T16 | S20–S24 | inline | done | Verified behavior, accessibility, content and all new learning materials: 21 Node tests, syntax, browser regression and diff check pass. Commit: 406077a.
 
 ## Log
 L1. Original request: "Vamos a crear una seccion exclusivamente de AI, donde conversemos de los temas mas importantes en la actualidad, basado en gentleman programing book, gentle-ai, gentle-shell, engram, vamos a explicar los conceptos de: inteligencia artificial, tipos de inteligencia artificial, inteligencia artificial generativa, cuando los conceptos esten claros vamos a explicar los conceptos de llm, y aterrizamos en los conceptos actuales como hardness, skill, mcp, agentes, orquestador, cuando esto este claro empezamos a explicar todo el ecosistema de gentle-ai y gentle-shell, lo haremos en html, css, javascript y lo integraremos al ebook mediante un link quiero que lo crees como un curso aparte mediante una presentacion web, lo subiremos a un repositorio por aparte y lo anexaremos al curso"
