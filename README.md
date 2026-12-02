@@ -55,6 +55,10 @@ Repositorio: https://github.com/statick88/ai-agentic-course
 
 GitHub Pages: https://statick88.github.io/ai-agentic-course/
 
+## Vigencia del contenido
+
+Cada módulo muestra su fecha de revisión. Revise fuentes, fechas, licencias y ejemplos antes de reutilizar el material; actualice esa fecha solo después de una revisión editorial verificable.
+
 ## Podcasts
 
 La [serie temática de seis podcasts](assets/podcasts/index.html) aporta guiones de locución, fuentes y un formato de producción texto-primero. No incluye audio, música ni efectos: sus licencias y la grabación requieren una revisión editorial antes de publicar.

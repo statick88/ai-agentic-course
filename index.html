@@ -26,16 +26,17 @@
         <a href="#m1-bienvenida">01 Historia</a>
         <a href="#m2-fundamentos">02 Fundamentos</a>
         <a href="#m3-llm">03 LLM</a>
-        <a href="#m4-agentes">04 Agentes</a>
-        <a href="#m5-metodos">05 Métodos</a>
-        <a href="#m6-ecosistema">06 Ecosistema</a>
+        <a href="#m3-rag">04 RAG</a>
+        <a href="#m4-agentes">05 Agentes</a>
+        <a href="#m5-metodos">06 Métodos</a>
+        <a href="#m6-ecosistema">07 Ecosistema</a>
         <a href="SOURCES.md">Fuentes y lecturas</a>
       </nav>
     </details>
 
     <section class="slides" aria-label="Diapositivas de la presentación">
       <article class="slide timeline-slide" id="m1-bienvenida">
-        <p class="kicker">SECCIÓN 01 · HISTORIA Y RECORRIDO</p>
+        <p class="kicker">SECCIÓN 01 · HISTORIA Y RECORRIDO · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>Historia de la IA: de neuronas lógicas a sistemas de IA agéntica.</h2>
         <p>Hitos y continuidades: reglas, aprendizaje, LLM y sistemas compuestos.</p>
         <figure class="archify-diagram archify-timeline" aria-labelledby="history-caption">
@@ -45,7 +46,7 @@
       </article>
 
       <article class="slide" id="m2-fundamentos">
-        <p class="kicker">SECCIÓN 02 · FUNDAMENTOS</p>
+        <p class="kicker">SECCIÓN 02 · FUNDAMENTOS · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>Comprender IA evita confundir una interfaz con inteligencia.</h2>
         <p>Las categorías ayudan a ubicar qué hace un sistema, qué no demuestra y dónde interviene la verificación humana.</p>
         <figure class="archify-diagram">
@@ -93,7 +94,7 @@ Evidencia: 3 preguntas respondidas y explicadas</code></pre>
       </article>
 
       <article class="slide" id="m3-llm">
-        <p class="kicker">SECCIÓN 03 · LLM</p>
+        <p class="kicker">SECCIÓN 03 · LLM · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>Un LLM predice continuaciones de tokens dentro de un contexto finito.</h2>
         <p>Tokens, entrenamiento, inferencia y contexto explican tanto sus resultados útiles como sus límites.</p>
       </article>
@@ -122,8 +123,31 @@ Pide: pregunta, solución y explicación breve</code></pre>
         <details><summary>Autochequeo: ¿respuesta fluida = respuesta cierta?</summary><p><strong>Respuesta:</strong> no; la fluidez lingüística no es evidencia independiente.</p></details>
       </article>
 
+      <article class="slide" id="m3-rag">
+        <p class="kicker">SECCIÓN 04 · RAG · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
+        <h2>RAG acerca fuentes al LLM antes de que redacte una respuesta.</h2>
+        <p>RAG significa <em>generación aumentada por recuperación</em>. Primero busca o recupera fragmentos de fuentes; después los entrega como contexto para que el LLM redacte. No hace falta programar para distinguir sus piezas: fuente, fragmento recuperado, respuesta y revisión.</p>
+        <pre><code>Pregunta: ¿qué dice el reglamento de evaluación?
+RAG: recupera fragmentos de fuentes → LLM redacta → persona contrasta</code></pre>
+        <p>RAG no cambia los pesos del modelo durante la consulta: añade información externa y localizada al contexto.</p>
+      </article>
+
+      <article class="slide" id="m3-rag-limites">
+        <h2>Recuperar un texto no garantiza que la respuesta sea correcta.</h2>
+        <p>Una fuente puede estar desactualizada, el fragmento puede ser incompleto o la búsqueda puede recuperar algo que no responde la pregunta. Pida procedencia: enlace, fecha y fragmento usado; después compruebe que realmente respalda la conclusión.</p>
+        <details><summary>Autochequeo: ¿RAG elimina las alucinaciones?</summary><p><strong>Respuesta:</strong> no. Puede aportar evidencia relevante, pero el modelo aún puede interpretar mal, omitir contexto o redactar una afirmación no respaldada.</p></details>
+      </article>
+
+      <article class="slide" id="m3-geoespacial">
+        <h2>Un caso geoespacial académico empieza por la procedencia, no por un mapa generado.</h2>
+        <p>Para estudiar una pregunta territorial, primero delimite la pregunta, confirme qué datos abiertos, metadatos, licencia y escala son apropiados, y conserve la fuente de cada fragmento recuperado. Copernicus Data Space Ecosystem ilustra catálogos, metadatos y trazabilidad; no sustituye la revisión disciplinar.</p>
+        <pre><code>Pregunta acotada → datos y licencia por confirmar →
+propuesta de análisis → revisión humana → comunicación responsable</code></pre>
+        <p>No infiere conclusiones territoriales, características de personas ni permisos a partir de un resultado de IA. Antes de usar datos reales, confirme autorización institucional, privacidad y contexto local.</p>
+      </article>
+
       <article class="slide" id="m4-agentes">
-        <p class="kicker">SECCIÓN 04 · AGENTES</p>
+        <p class="kicker">SECCIÓN 05 · AGENTES · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>Un agente combina modelo, estado, herramientas y una política de ejecución.</h2>
         <p>Workflows, harnesses, skills, MCP y orquestación describen piezas distintas de un sistema con límites definidos.</p>
       </article>
@@ -163,7 +187,7 @@ Pide: pregunta, solución y explicación breve</code></pre>
       </article>
 
       <article class="slide" id="m5-metodos">
-        <p class="kicker">SECCIÓN 05 · MÉTODOS</p>
+        <p class="kicker">SECCIÓN 06 · MÉTODOS · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>SDD, ODD y RDD tienen propósitos distintos para convertir intención en evidencia revisable.</h2>
         <p>El recorrido compara cómo cada método trata la ambigüedad, la incertidumbre y la evidencia sin imponer una secuencia universal.</p>
       </article>
@@ -192,7 +216,7 @@ explica cada error frecuente.</code></pre>
       </article>
 
       <article class="slide" id="m6-ecosistema">
-        <p class="kicker">SECCIÓN 06 · ECOSISTEMA</p>
+        <p class="kicker">SECCIÓN 07 · ECOSISTEMA · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>El ecosistema coordina prácticas, no transfiere responsabilidad al modelo.</h2>
         <p>Gentle AI, Gentle Shell y Engram se sitúan aquí según sus descripciones públicas, sin asumir comandos, versiones o capacidades.</p>
       </article>
@@ -229,6 +253,7 @@ explica cada error frecuente.</code></pre>
         <p>Para el quiz Python: defina aceptación, genere un borrador, ejecute el código, explique resultados, revise de forma independiente y decida explícitamente qué entregar.</p>
         <details open><summary>Chequeo final</summary><p><strong>¿Qué harás primero?</strong> Escribir un objetivo verificable y una condición de aceptación antes de pedir generación.</p></details>
         <p>Continúe con la <a href="assets/podcasts/index.html">serie temática de podcasts y guiones de locución</a>; los seis episodios mantienen las fuentes y los límites explicados en esta presentación.</p>
+        <p>Practique con el <a href="assets/labs/README.md">catálogo de laboratorios y rúbricas</a>, incluido el diseño prospectivo de un caso geoespacial académico.</p>
         <p>Autor: <a href="https://statick88.github.io">Diego Medardo Saavedra García</a>.</p>
       </article>
     </section>

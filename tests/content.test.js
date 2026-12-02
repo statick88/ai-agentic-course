@@ -13,7 +13,7 @@ function positionOf(id) {
 
 test('la presentación conserva contenido semántico y accesible sin JavaScript', () => {
   assert.match(html, /<article class="slide"/);
-  assert.equal((html.match(/<article class="[^"]*\bslide\b[^"]*"/g) || []).length, 29);
+  assert.equal((html.match(/<article class="[^"]*\bslide\b[^"]*"/g) || []).length, 32);
   assert.match(html, /<h1>/);
   assert.match(html, /<details>/);
   assert.match(html, /Objetivo: practicar listas en Python/);
@@ -99,6 +99,35 @@ test('las fuentes separan historia, convenciones y la referencia de lectura del 
   assert.match(sources, /pendiente/i);
 });
 
+test('los fundamentos preceden a LLM, RAG y agentes sin objetivos por módulo', () => {
+  const order = ['m2-fundamentos', 'm3-llm', 'm3-limites', 'm3-rag', 'm3-rag-limites', 'm4-agentes'];
+  for (let index = 1; index < order.length; index += 1) {
+    assert.ok(positionOf(order[index - 1]) < positionOf(order[index]), `${order[index - 1]} precede a ${order[index]}`);
+  }
+  const rag = html.match(/<article class="slide" id="m3-rag">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(rag, 'la explicación de RAG existe');
+  assert.match(rag, /recupera fragmentos de fuentes/);
+  assert.match(rag, /no cambia los pesos/);
+  assert.doesNotMatch(rag, /Objetivos:/i);
+  const ragLimits = html.match(/<article class="slide" id="m3-rag-limites">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(ragLimits, 'los límites de RAG existen');
+  assert.match(ragLimits, /no garantiza que la respuesta sea correcta/);
+  assert.match(ragLimits, /procedencia/);
+});
+
+test('los guiones 02 a 04 ofrecen un puente guiado en español de fundamentos a RAG y agentes', () => {
+  const fundamentals = fs.readFileSync('assets/podcasts/scripts/02-fundamentos.md', 'utf8');
+  const llm = fs.readFileSync('assets/podcasts/scripts/03-llm.md', 'utf8');
+  const agents = fs.readFileSync('assets/podcasts/scripts/04-agentes.md', 'utf8');
+  assert.match(fundamentals, /Paso a paso/);
+  assert.match(fundamentals, /no necesitas programar/i);
+  assert.match(llm, /RAG/);
+  assert.match(llm, /recuperar fragmentos/);
+  assert.match(llm, /no sustituye la verificación/);
+  assert.match(agents, /RAG no es un agente/);
+  assert.match(agents, /no toma decisiones por sí solo/);
+});
+
 test('la presentación enlaza la serie temática de podcasts y sus guiones', () => {
   assert.match(html, /assets\/podcasts\/index\.html/);
   assert.ok(fs.existsSync('assets/podcasts/index.html'), 'el índice de podcasts existe');
@@ -108,4 +137,13 @@ test('la presentación enlaza la serie temática de podcasts y sus guiones', () 
   for (const script of ['01-historia', '02-fundamentos', '03-llm', '04-agentes', '05-metodos', '06-ecosistema']) {
     assert.match(podcastIndex, new RegExp(`scripts/${script}\\.md`));
   }
+});
+
+test('muestra vigencia por módulo, laboratorios y un caso geoespacial con límites', () => {
+  assert.equal((html.match(/datetime="2026-12-02"/g) || []).length, 7);
+  assert.match(html, /assets\/labs\/README\.md/);
+  assert.ok(fs.existsSync('assets/labs/README.md'), 'el catálogo de laboratorios existe');
+  assert.match(html, /caso geoespacial académico/i);
+  assert.match(html, /no infiere conclusiones territoriales/i);
+  assert.match(sources, /Copernicus Data Space Ecosystem/);
 });

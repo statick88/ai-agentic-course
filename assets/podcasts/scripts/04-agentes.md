@@ -10,9 +10,13 @@
 
 LOCUCIÓN: Llamar “agente” a cualquier chatbot oculta decisiones de diseño. En esta serie, un agente es una combinación de modelo, estado, herramientas y una política de ejecución. Lo importante no es solo qué puede hacer: también qué límites aplica y qué evidencia deja.
 
+LOCUCIÓN: Antes de seguir, una distinción clave: RAG no es un agente. RAG recupera información para una respuesta; un agente puede elegir próximos pasos y usar herramientas dentro de límites. Ninguno toma decisiones por sí solo: una persona y el sistema definen permisos, revisión y consecuencias.
+
 **0:30 — Workflow y agente**
 
 LOCUCIÓN: Un workflow fija pasos: validar, generar y revisar. Un agente puede decidir el siguiente paso dentro de límites definidos: observar, decidir, actuar y comprobar. Si las reglas de un cuestionario son estables, un workflow suele ser suficiente. Añadir autonomía sin necesidad aumenta la superficie de fallo.
+
+LOCUCIÓN: Imagina el puente completo: el LLM redacta; RAG puede traer un fragmento del reglamento; el workflow ordena pasos conocidos; y un agente, si hace falta, decide cuál herramienta consultar después. Separar estas piezas permite revisar cada una sin atribuirle poderes que no tiene.
 
 **1:45 — El harness encuadra**
 
@@ -46,7 +50,7 @@ LOCUCIÓN: [FUENTES EN VOZ] Para ReAct, consulta el artículo de Yao y colaborad
 
 ## Fuentes y atribución
 
-- Presentación: `index.html`, `m4-agentes`, `m4-workflows`, `m4-harness`, `m4-skills`, `m4-mcp` y `m4-orquestador`.
+- Presentación: `index.html`, `m3-rag`, `m3-rag-limites`, `m4-agentes`, `m4-workflows`, `m4-harness`, `m4-skills`, `m4-mcp` y `m4-orquestador`.
 - Yao et al. (2022), *ReAct: Synergizing Reasoning and Acting in Language Models*. https://arxiv.org/abs/2210.03629
 - Model Context Protocol. https://modelcontextprotocol.io
 - Base editorial: `SOURCES.md`, “Hechos históricos y técnicos”.

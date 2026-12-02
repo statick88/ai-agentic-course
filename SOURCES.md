@@ -8,8 +8,10 @@ Esta presentación está escrita de forma independiente. Las fuentes siguientes 
 - Turing, A. M. (1950), *Computing Machinery and Intelligence*, *Mind*. https://academic.oup.com/mind/article/LIX/236/433/986238
 - McCarthy, J. et al. (1955), propuesta Dartmouth; reunión de verano de 1956. https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html
 - Vaswani et al. (2017), *Attention Is All You Need*. https://arxiv.org/abs/1706.03762
+- Lewis et al. (2020), *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. https://arxiv.org/abs/2005.11401
 - Yao et al. (2022), *ReAct: Synergizing Reasoning and Acting in Language Models*. https://arxiv.org/abs/2210.03629
 - Model Context Protocol. https://modelcontextprotocol.io
+- Copernicus Data Space Ecosystem: documentación de catálogo, metadatos y trazabilidad para datos de observación de la Tierra. https://documentation.dataspace.copernicus.eu/
 
 ## Convenciones del ecosistema
 

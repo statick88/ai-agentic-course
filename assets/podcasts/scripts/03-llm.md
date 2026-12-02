@@ -36,18 +36,25 @@ LOCUCIÓN: Una alucinación es una salida plausible que no está respaldada de f
 
 LOCUCIÓN: [ÉNFASIS] Frente a una afirmación importante, cambia “suena convincente” por una acción: consulta la fuente, ejecuta la prueba, repite el cálculo o pide una revisión independiente. Y no delegues decisiones de alto impacto sin controles humanos.
 
-**5:30 — Mini protocolo**
+**5:30 — Puente hacia RAG**
+
+LOCUCIÓN: Cuando la pregunta depende de documentos concretos —un reglamento, una guía docente o artículos seleccionados— podemos usar RAG, sigla de generación aumentada por recuperación. En palabras sencillas: el sistema intenta recuperar fragmentos de fuentes y los entrega al LLM como contexto antes de redactar.
+
+LOCUCIÓN: Recuperar fragmentos no entrena de nuevo al modelo ni cambia sus pesos. RAG no sustituye la verificación: hay que mirar el enlace, la fecha, el fragmento y si realmente responde la pregunta. RAG puede ayudar a localizar evidencia; no convierte una respuesta en verdadera por sí solo.
+
+**6:05 — Mini protocolo**
 
 LOCUCIÓN: Antes de usar una respuesta, pregunta: ¿qué parte es un borrador?, ¿qué parte se puede ejecutar o contrastar?, ¿qué fuente respalda el hecho?, ¿qué persona decide la consecuencia? Ese protocolo sirve tanto para un ejemplo de Python como para una investigación más amplia.
 
-**6:05 — Fuentes y salida**
+**6:45 — Fuentes y salida**
 
-LOCUCIÓN: [FUENTES EN VOZ] Este episodio adapta el bloque LLM de la presentación. El contexto histórico de los Transformers se atribuye a *Attention Is All You Need*, de Vaswani y colaboradores. Consulta el enlace en las notas para profundizar.
+LOCUCIÓN: [FUENTES EN VOZ] Este episodio adapta los bloques LLM y RAG de la presentación. El contexto histórico de los Transformers se atribuye a *Attention Is All You Need*, de Vaswani y colaboradores; RAG se documenta en el trabajo de Lewis y colaboradores. Consulta los enlaces en las notas para profundizar. El siguiente episodio separa RAG de los agentes y explica sus límites.
 
 [MÚSICA: salida de 3 s]
 
 ## Fuentes y atribución
 
-- Presentación: `index.html`, `m3-llm`, `m3-tokens`, `m3-entrenamiento`, `m3-contexto` y `m3-limites`.
+- Presentación: `index.html`, `m3-llm`, `m3-tokens`, `m3-entrenamiento`, `m3-contexto`, `m3-limites`, `m3-rag` y `m3-rag-limites`.
 - Vaswani et al. (2017), *Attention Is All You Need*. https://arxiv.org/abs/1706.03762
+- Lewis et al. (2020), *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. https://arxiv.org/abs/2005.11401
 - Base editorial: `SOURCES.md`, “Hechos históricos y técnicos”.

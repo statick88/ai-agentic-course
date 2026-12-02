@@ -22,6 +22,11 @@ S16. "estilo minimalista"
 S17. "debemos tener armonia entre las graficas y diagramas vamos a utilizar archify para los diagramas, continua con los podcast"
 S18. "Serie por bloques temáticos"
 S19. "Migrar todos los diagramas actuales"
+S20. "Un poco más de base en fundamentos de IA antes de entrar a RAG y agentes. Para alguien como yo, que no viene de software, el salto se siente fuerte."
+S21. "Más material explicado en español, porque varias lecturas siguen en inglés."
+S22. "Laboratorios con rúbricas claras, para saber qué se espera y cómo se evalúa."
+S23. "Alguna fecha de actualización por módulo, porque estos temas cambian rapidísimo."
+S24. "Y si se puede, algún ejemplo aplicado fuera del software, como datos o análisis geoespacial. Ahí lo podríamos aprovechar más en la academia."
 
 ## Tasks
 T1 | S1–S6 | delegated | done | 41-slide course with cyan standard presentation UI and tested navigation. Commit: ef36a7d.
@@ -36,6 +41,10 @@ T4 | S1, S8–S10, S14–S16 | inline + independent verify | done | Public prese
 T10 | S17, S19 | delegated | done | Replaced all seven conceptual diagrams with coherent Archify artifacts and integrated them responsively. Commit: 8f8ebdc.
 T11 | S17, S18 | delegated | done | Created six Spanish episode scripts, a production format, and an accessible podcast index linked from the presentation. Commit: 9eefa6c.
 T12 | S17–S19 | inline | done | Verified presentation behavior, diagram integration, and podcast deliverables: 18 Node tests, syntax, browser regression, and diff check pass. Commits: 8f8ebdc, 9eefa6c.
+T13 | S20–S21 | delegated | done | Strengthened Spanish IA foundations and bridged LLM, RAG and agents for non-software learners. Commit: pending.
+T14 | S22 | delegated | done | Added a Spanish catalog of three laboratories with rubrics, evidence and evaluation criteria. Commit: pending.
+T15 | S23–S24 | inline | done | Added per-module review dates and an academic data/geospatial example with provenance and human-review limits. Commit: pending.
+T16 | S20–S24 | inline | done | Verified behavior, accessibility, content and all new learning materials: 21 Node tests, syntax, browser regression and diff check pass. Commit: pending.
 
 ## Log
 L1. Original request: "Vamos a crear una seccion exclusivamente de AI, donde conversemos de los temas mas importantes en la actualidad, basado en gentleman programing book, gentle-ai, gentle-shell, engram, vamos a explicar los conceptos de: inteligencia artificial, tipos de inteligencia artificial, inteligencia artificial generativa, cuando los conceptos esten claros vamos a explicar los conceptos de llm, y aterrizamos en los conceptos actuales como hardness, skill, mcp, agentes, orquestador, cuando esto este claro empezamos a explicar todo el ecosistema de gentle-ai y gentle-shell, lo haremos en html, css, javascript y lo integraremos al ebook mediante un link quiero que lo crees como un curso aparte mediante una presentacion web, lo subiremos a un repositorio por aparte y lo anexaremos al curso"
@@ -78,3 +87,6 @@ L37. User selection: "Migrar todos los diagramas actuales".
 L38. Completed T10: seven Archify diagrams integrated as responsive HTML embeds; Archify finalize receipts passed before repository whitespace normalization, and project browser checks passed after normalization. Commit: 8f8ebdc.
 L39. Completed T11: six Spanish, text-first podcast scripts, production guidance and a linked static index; no audio, music or effects were produced. Commit: 9eefa6c.
 L40. T12 verification: node --test tests/*.test.js (18/18), node syntax checks, Chrome browser regression across 320/390/768/1440, and git diff --check passed. Native assess was unassessable because untracked files require an explicit declaration; no native review was started.
+L41. User feedback authorized for implementation: "Hola Dieguiño, me pareció interesante. No conozco mucho del tema, pero creo que es una ruta bien armada, sobre todo cómo pasa de arquitectura de software a RAG, agentes y MCP \n\nYo, como profe, esperaría por ejemplo:\n\n•⁠  ⁠Un poco más de base en fundamentos de IA antes de entrar a RAG y agentes. Para alguien como yo, que no viene de software, el salto se siente fuerte.\n•⁠  ⁠Más material explicado en español, porque varias lecturas siguen en inglés.\n•⁠  ⁠Laboratorios con rúbricas claras, para saber qué se espera y cómo se evalúa.\n•⁠  ⁠Alguna fecha de actualización por módulo, porque estos temas cambian rapidísimo.\n•⁠  ⁠Y si se puede, algún ejemplo aplicado fuera del software, como datos o análisis geoespacial. Ahí lo podríamos aprovechar más en la academia.\n\nBuen aporte, de verdad. Felicitaciones 👏"
+L42. User selected: "Sí, implementar todo".
+L43. T13–T16 completed: Spanish foundations → LLM → RAG → agents bridge, three rubric-based laboratories, per-module review dates, and a provenance-first academic geospatial planning case. Full checks passed: 21 Node tests, syntax, Chrome regression at 320/390/768/1440, and git diff --check.
