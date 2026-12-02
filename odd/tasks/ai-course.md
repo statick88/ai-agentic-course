@@ -27,6 +27,7 @@ S21. "Más material explicado en español, porque varias lecturas siguen en ingl
 S22. "Laboratorios con rúbricas claras, para saber qué se espera y cómo se evalúa."
 S23. "Alguna fecha de actualización por módulo, porque estos temas cambian rapidísimo."
 S24. "Y si se puede, algún ejemplo aplicado fuera del software, como datos o análisis geoespacial. Ahí lo podríamos aprovechar más en la academia."
+S25. "vamos a adoptar esta imagen de marca https://secwing.academy/cursos/introduccion-ctf/leccion/bienvenida" / "copia el diseno"
 
 ## Tasks
 T1 | S1–S6 | delegated | done | 41-slide course with cyan standard presentation UI and tested navigation. Commit: ef36a7d.
@@ -45,6 +46,7 @@ T13 | S20–S21 | delegated | done | Strengthened Spanish IA foundations and bri
 T14 | S22 | delegated | done | Added a Spanish catalog of three laboratories with rubrics, evidence and evaluation criteria. Commit: 406077a.
 T15 | S23–S24 | inline | done | Added per-module review dates and an academic data/geospatial example with provenance and human-review limits. Commit: 406077a.
 T16 | S20–S24 | inline | done | Verified behavior, accessibility, content and all new learning materials: 21 Node tests, syntax, browser regression and diff check pass. Commit: 406077a.
+T17 | S25 | inline | in_progress | Apply the chosen original Signal grid direction from `design/secwing-inspired/02-signal-grid.html` to the presentation without copying brand assets or content. Commit: pending.
 
 ## Log
 L1. Original request: "Vamos a crear una seccion exclusivamente de AI, donde conversemos de los temas mas importantes en la actualidad, basado en gentleman programing book, gentle-ai, gentle-shell, engram, vamos a explicar los conceptos de: inteligencia artificial, tipos de inteligencia artificial, inteligencia artificial generativa, cuando los conceptos esten claros vamos a explicar los conceptos de llm, y aterrizamos en los conceptos actuales como hardness, skill, mcp, agentes, orquestador, cuando esto este claro empezamos a explicar todo el ecosistema de gentle-ai y gentle-shell, lo haremos en html, css, javascript y lo integraremos al ebook mediante un link quiero que lo crees como un curso aparte mediante una presentacion web, lo subiremos a un repositorio por aparte y lo anexaremos al curso"
@@ -90,3 +92,5 @@ L40. T12 verification: node --test tests/*.test.js (18/18), node syntax checks, 
 L41. User feedback authorized for implementation: "Hola Dieguiño, me pareció interesante. No conozco mucho del tema, pero creo que es una ruta bien armada, sobre todo cómo pasa de arquitectura de software a RAG, agentes y MCP \n\nYo, como profe, esperaría por ejemplo:\n\n•⁠  ⁠Un poco más de base en fundamentos de IA antes de entrar a RAG y agentes. Para alguien como yo, que no viene de software, el salto se siente fuerte.\n•⁠  ⁠Más material explicado en español, porque varias lecturas siguen en inglés.\n•⁠  ⁠Laboratorios con rúbricas claras, para saber qué se espera y cómo se evalúa.\n•⁠  ⁠Alguna fecha de actualización por módulo, porque estos temas cambian rapidísimo.\n•⁠  ⁠Y si se puede, algún ejemplo aplicado fuera del software, como datos o análisis geoespacial. Ahí lo podríamos aprovechar más en la academia.\n\nBuen aporte, de verdad. Felicitaciones 👏"
 L42. User selected: "Sí, implementar todo".
 L43. T13–T16 completed: Spanish foundations → LLM → RAG → agents bridge, three rubric-based laboratories, per-module review dates, and a provenance-first academic geospatial planning case. Full checks passed: 21 Node tests, syntax, Chrome regression at 320/390/768/1440, and git diff --check.
+L44. User requested adoption of the visual direction from https://secwing.academy/cursos/introduccion-ctf/leccion/bienvenida. We will derive a high-level visual language only and not copy its logo, branded artwork, text or other protected assets.
+L45. Design handoff started for `design/secwing-inspired/02-signal-grid.html` (Signal grid); it is the chosen artboard and the other artboards remain alternatives.

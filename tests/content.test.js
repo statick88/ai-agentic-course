@@ -6,6 +6,7 @@ const html = fs.readFileSync('index.html', 'utf8');
 const readme = fs.readFileSync('README.md', 'utf8');
 const sources = fs.readFileSync('SOURCES.md', 'utf8');
 const historyDiagram = fs.readFileSync('assets/diagrams/ai-history.html', 'utf8');
+const styles = fs.readFileSync('styles.css', 'utf8');
 
 function positionOf(id) {
   return html.indexOf(`id="${id}"`);
@@ -137,6 +138,13 @@ test('la presentación enlaza la serie temática de podcasts y sus guiones', () 
   for (const script of ['01-historia', '02-fundamentos', '03-llm', '04-agentes', '05-metodos', '06-ecosistema']) {
     assert.match(podcastIndex, new RegExp(`scripts/${script}\\.md`));
   }
+});
+
+test('aplica una cuadrícula de señal para orientar la presentación ampliada', () => {
+  assert.match(styles, /grid-template-columns: minmax\(11rem, 15rem\) minmax\(0, 1fr\)/);
+  assert.match(styles, /\.js \.module-menu \{[^}]*grid-column: 1/s);
+  assert.match(styles, /\.js \.slides \{[^}]*grid-column: 2/s);
+  assert.match(styles, /@media \(max-width: 70rem\)/);
 });
 
 test('muestra vigencia por módulo, laboratorios y un caso geoespacial con límites', () => {

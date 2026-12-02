@@ -113,14 +113,24 @@ summary { cursor: pointer; }
   min-height: 0;
   height: 100%;
   overflow: hidden;
-  padding: .45rem max(1rem, 3vw);
+  padding: 0;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-columns: minmax(11rem, 15rem) minmax(0, 1fr);
 }
-.js .module-menu { margin: 0 0 .45rem; position: relative; z-index: 2; }
-.js .module-menu summary { font-size: .8rem; }
-.js .module-index { position: absolute; margin: .3rem 0 0; padding: .6rem; max-width: min(36rem, 94vw); background: var(--surface); border: 1px solid var(--line); }
-.js .slides { display: block; min-height: 0; }
+.js .module-menu {
+  grid-column: 1;
+  margin: 0;
+  padding: 1rem;
+  position: relative;
+  z-index: 2;
+  border-right: 1px solid var(--line);
+  background: var(--surface);
+}
+.js .module-menu summary { font-size: .8rem; color: var(--cyan); }
+.js .module-index { display: grid; gap: .25rem; margin-top: .75rem; }
+.js .module-index a { border: 0; border-left: 2px solid transparent; padding: .45rem .55rem; }
+.js .module-index a:hover { border-color: var(--cyan); background: var(--bg); }
+.js .slides { grid-column: 2; display: block; min-height: 0; padding: .45rem max(1rem, 3vw); }
 .js .slide { display: none; }
 @keyframes slide-enter-forward { from { opacity: 0; } to { opacity: 1; } }
 @keyframes slide-enter-backward { from { opacity: 0; } to { opacity: 1; } }
@@ -166,6 +176,13 @@ summary { cursor: pointer; }
 .js.read-all .slide { display: flex; height: auto; min-height: 30rem; overflow: visible; }
 .js.read-all .source-access { display: block; }
 .js.read-all .controls { position: static; display: flex; }
+
+@media (max-width: 70rem) {
+  .js main { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); padding: .45rem max(1rem, 3vw); }
+  .js .module-menu { grid-column: 1; border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 .45rem; background: transparent; }
+  .js .module-index { position: absolute; margin: .3rem 0 0; padding: .6rem; max-width: min(36rem, 94vw); background: var(--surface); border: 1px solid var(--line); }
+  .js .slides { grid-column: 1; padding: 0; }
+}
 
 @media (max-width: 38rem) {
   .slide { min-height: auto; }
