@@ -55,6 +55,10 @@ Repositorio: https://github.com/statick88/ai-agentic-course
 
 GitHub Pages: https://statick88.github.io/ai-agentic-course/
 
+## Podcasts
+
+La [serie temática de seis podcasts](assets/podcasts/index.html) aporta guiones de locución, fuentes y un formato de producción texto-primero. No incluye audio, música ni efectos: sus licencias y la grabación requieren una revisión editorial antes de publicar.
+
 ## Material y atribución
 
 La presentación es una explicación original. La referencia pública al capítulo del libro figura como lectura complementaria en `SOURCES.md`; no se reproduce su texto ni ilustraciones. ODD y RDD se atribuyen a la documentación de Gentle AI, no a ese capítulo.

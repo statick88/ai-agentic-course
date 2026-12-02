@@ -98,3 +98,14 @@ test('las fuentes separan historia, convenciones y la referencia de lectura del 
   assert.match(sources, /lectura pública/i);
   assert.match(sources, /pendiente/i);
 });
+
+test('la presentación enlaza la serie temática de podcasts y sus guiones', () => {
+  assert.match(html, /assets\/podcasts\/index\.html/);
+  assert.ok(fs.existsSync('assets/podcasts/index.html'), 'el índice de podcasts existe');
+  const podcastIndex = fs.readFileSync('assets/podcasts/index.html', 'utf8');
+  assert.match(podcastIndex, /De token a agente/);
+  assert.match(podcastIndex, /formato-produccion-texto-primero\.md/);
+  for (const script of ['01-historia', '02-fundamentos', '03-llm', '04-agentes', '05-metodos', '06-ecosistema']) {
+    assert.match(podcastIndex, new RegExp(`scripts/${script}\\.md`));
+  }
+});
