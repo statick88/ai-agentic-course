@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "ca0aee25-2cb9-4f2d-88f9-c95c94806a39",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "/Users/statick/dev/courses/ai-agentic-course/.archify/workflow-ai-response-20261202-010355/candidate.json",
+  "output": "/Users/statick/dev/courses/ai-agentic-course/assets/diagrams/ai-response.html",
+  "specification": {
+    "sha256": "00378b7af7a0bcfdded786a2e2b808bee36f817283557966ff59cb0f12007b85",
+    "bytes": 1678
+  },
+  "artifact": {
+    "sha256": "4fe85c31278141a0b9786bc7a75f094a305a13dffe57cbce4a85aff2c4d4c978",
+    "bytes": 928268
+  }
+}

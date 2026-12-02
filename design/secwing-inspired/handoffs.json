@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "chosen": "02-signal-grid.html",
+  "handoffs": {
+    "02-signal-grid.html": {
+      "status": "implemented",
+      "queued": false,
+      "sentAt": "2026-12-02T22:19:33.088Z",
+      "startedAt": "2026-12-02T22:19:40.593Z",
+      "implementedAt": "2026-12-02T22:20:55.466Z",
+      "feature": "odd/tasks/ai-course.md",
+      "note": "Signal grid aplicado a `styles.css`: panel de navegación modular en escritorio, reflujo a menú compacto en pantallas estrechas; se preservan foco visible, movimiento reducido, impresión y lectura sin JavaScript."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "18363276-2ed2-4561-8805-90b6d367e575",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/Users/statick/dev/courses/ai-agentic-course/.archify/architecture-mcp-controls-20261202-010355/candidate.json",
+  "output": "/Users/statick/dev/courses/ai-agentic-course/assets/diagrams/mcp-controls.html",
+  "specification": {
+    "sha256": "43351397660815b220a4a9851b38793773d8e5be684e739c8a4fe2842becf80b",
+    "bytes": 1205
+  },
+  "artifact": {
+    "sha256": "f6c4b9f88d13f4cecc18ef7fe0bcb6feb6f50f310ad23380c01b254a67fcdd18",
+    "bytes": 927947
+  }
+}

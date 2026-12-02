@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "517459ea-2cb7-4279-bea1-cd48acd40257",
+  "status": "current",
+  "command": "deliver",
+  "type": "timeline",
+  "input": "/Users/statick/dev/courses/ai-agentic-course/.archify/timeline-ai-history-20261202-010355/candidate.json",
+  "output": "/Users/statick/dev/courses/ai-agentic-course/assets/diagrams/ai-history.html",
+  "specification": {
+    "sha256": "6244d013409c9e8ad8e2b4b29e1619ab75ddab10276bbbc771bd1b3929cb9482",
+    "bytes": 2963
+  },
+  "artifact": {
+    "sha256": "993e4427d1b484f320dbfc72fe062ea63dfd8f331ce156bc47de6dcda371d4fe",
+    "bytes": 944015
+  }
+}

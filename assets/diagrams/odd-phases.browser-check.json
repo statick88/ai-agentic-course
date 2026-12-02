@@ -1,0 +1,925 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "browser-check",
+  "evidenceKind": "automated-browser",
+  "status": "pass",
+  "visualReview": "not-requested",
+  "provenance": "current",
+  "deliveryReceiptId": "8f421cbd-e47e-4903-936e-1495691627e3",
+  "artifact": {
+    "path": "/Users/statick/dev/courses/ai-agentic-course/assets/diagrams/odd-phases.html",
+    "sha256": "770d3d939cdbf80c97c8da6999dad0b50b5b1dd0cb8f050ba252b939ff66161a",
+    "bytes": 927295
+  },
+  "state": {
+    "detail": "read",
+    "motion": "still"
+  },
+  "chrome": {
+    "status": "available",
+    "executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+  },
+  "diagnostics": [],
+  "containment": {
+    "status": "pass",
+    "policy": "fit-or-reader-declared-readable-vertical-scroll",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1376,
+        "diagramWidth": 1346,
+        "pageComposition": {
+          "bodyPaddingPx": 12,
+          "headerPx": 52,
+          "diagramChromePx": 78,
+          "svgPx": 646,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 407,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 213,
+            "spaceAboveNodesPx": 189,
+            "spaceBelowNodesPx": 5
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "theme": "light",
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1000,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1536,
+        "diagramWidth": 1488,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 150,
+          "svgPx": 714,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 450,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 236,
+            "spaceAboveNodesPx": 209,
+            "spaceBelowNodesPx": 6
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 16,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "light",
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 1080,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1856,
+        "diagramWidth": 1488,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 230,
+          "svgPx": 714,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 450,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 236,
+            "spaceAboveNodesPx": 209,
+            "spaceBelowNodesPx": 6
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 56,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "theme": "light",
+        "innerWidth": 2048,
+        "innerHeight": 1320,
+        "scrollWidth": 2048,
+        "scrollHeight": 1320,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1920,
+        "diagramWidth": 1488,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 68,
+          "diagramChromePx": 462,
+          "svgPx": 714,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 450,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 236,
+            "spaceAboveNodesPx": 209,
+            "spaceBelowNodesPx": 6
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 172,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      }
+    ]
+  },
+  "themeStates": {
+    "status": "pass",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "requestedTheme": "dark",
+        "resolvedTheme": "dark",
+        "ok": true
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "requestedTheme": "dark",
+        "resolvedTheme": "dark",
+        "ok": true
+      }
+    ]
+  },
+  "readability": {
+    "status": "pass",
+    "minimumProjectedNodeTextPx": 6,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1376,
+        "diagramWidth": 1346,
+        "pageComposition": {
+          "bodyPaddingPx": 12,
+          "headerPx": 52,
+          "diagramChromePx": 78,
+          "svgPx": 646,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 407,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 213,
+            "spaceAboveNodesPx": 189,
+            "spaceBelowNodesPx": 5
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "theme": "light",
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1000,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1536,
+        "diagramWidth": 1488,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 150,
+          "svgPx": 714,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 450,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 236,
+            "spaceAboveNodesPx": 209,
+            "spaceBelowNodesPx": 6
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 16,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "light",
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 1080,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1856,
+        "diagramWidth": 1488,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 230,
+          "svgPx": 714,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 450,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 236,
+            "spaceAboveNodesPx": 209,
+            "spaceBelowNodesPx": 6
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 56,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "theme": "light",
+        "innerWidth": 2048,
+        "innerHeight": 1320,
+        "scrollWidth": 2048,
+        "scrollHeight": 1320,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1920,
+        "diagramWidth": 1488,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 68,
+          "diagramChromePx": 462,
+          "svgPx": 714,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 450,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 236,
+            "spaceAboveNodesPx": 209,
+            "spaceBelowNodesPx": 6
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 172,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      }
+    ]
+  },
+  "viewerChrome": {
+    "status": "pass",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1376,
+        "diagramWidth": 1346,
+        "pageComposition": {
+          "bodyPaddingPx": 12,
+          "headerPx": 52,
+          "diagramChromePx": 78,
+          "svgPx": 646,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 407,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 213,
+            "spaceAboveNodesPx": 189,
+            "spaceBelowNodesPx": 5
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "theme": "light",
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1000,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1536,
+        "diagramWidth": 1488,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 150,
+          "svgPx": 714,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 450,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 236,
+            "spaceAboveNodesPx": 209,
+            "spaceBelowNodesPx": 6
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 16,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "light",
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 1080,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1856,
+        "diagramWidth": 1488,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 230,
+          "svgPx": 714,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 450,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 236,
+            "spaceAboveNodesPx": 209,
+            "spaceBelowNodesPx": 6
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 56,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "theme": "light",
+        "innerWidth": 2048,
+        "innerHeight": 1320,
+        "scrollWidth": 2048,
+        "scrollHeight": 1320,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "width-first",
+        "ok": true,
+        "readerWidth": 1920,
+        "diagramWidth": 1488,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 68,
+          "diagramChromePx": 462,
+          "svgPx": 714,
+          "cardsPx": 0,
+          "viewBoxHeight": 476
+        },
+        "viewBoxWidth": 992,
+        "workflowLanes": [
+          {
+            "frameId": "lane-0",
+            "heightPx": 450,
+            "nodeCount": 7,
+            "nodeIds": [
+              "autorizar",
+              "explorar",
+              "resolver",
+              "clasificar",
+              "registrar",
+              "cerrar",
+              "implementar"
+            ],
+            "nodeSpanPx": 236,
+            "spaceAboveNodesPx": 209,
+            "spaceBelowNodesPx": 6
+          }
+        ],
+        "minimumProjectedNodeTextPx": 10.3,
+        "minimumProjectedNonEdgeTextPx": 10.3,
+        "minimumProjectedEdgeTextPx": null,
+        "minimumProjectedNodeText": "Resolver incertidumbre",
+        "minimumProjectedNodeTextDetail": "primary",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "resolver"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": false,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 172,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 0,
+        "viewerChromeActive": false,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      }
+    ]
+  },
+  "captures": {
+    "status": "not-requested",
+    "screenshots": [],
+    "contactSheet": null
+  },
+  "sidecars": {
+    "receipt": "odd-phases.browser-check.json",
+    "files": []
+  }
+}

@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Curso introductorio independiente sobre IA y sistemas agénticos.">
+  <meta name="description" content="Presentación independiente sobre IA y sistemas agénticos.">
   <meta name="author" content="Diego Medardo Saavedra García">
-  <title>De token a agente | Curso de IA</title>
+  <title>De token a agente | Presentación de IA</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/timeline.css">
 </head>
 <body>
-  <a class="skip-link" href="#course">Saltar al curso</a>
+  <a class="skip-link" href="#course">Saltar a la presentación</a>
   <header class="topbar">
-    <p class="eyebrow">CURSO INDEPENDIENTE · IA / SISTEMAS AGÉNTICOS</p>
+    <p class="eyebrow">PRESENTACIÓN INDEPENDIENTE · IA / SISTEMAS AGÉNTICOS</p>
     <h1>De token a agente</h1>
     <p class="lede">Una ruta histórica y práctica para comprender antes de automatizar.</p>
     <a class="source-link" href="SOURCES.md">Fuentes</a>
@@ -20,115 +21,38 @@
   <main id="course" tabindex="-1">
     <noscript><p class="notice">JavaScript es opcional: el contenido completo permanece disponible para lectura continua.</p></noscript>
     <details class="module-menu">
-      <summary>Índice de módulos</summary>
-      <nav class="module-index" aria-label="Módulos del curso">
+      <summary>Índice de la presentación</summary>
+      <nav class="module-index" aria-label="Secciones de la presentación">
         <a href="#m1-bienvenida">01 Historia</a>
         <a href="#m2-fundamentos">02 Fundamentos</a>
         <a href="#m3-llm">03 LLM</a>
-        <a href="#m4-agentes">04 Agentes</a>
-        <a href="#m5-metodos">05 Métodos</a>
-        <a href="#m6-ecosistema">06 Ecosistema</a>
+        <a href="#m3-rag">04 RAG</a>
+        <a href="#m4-agentes">05 Agentes</a>
+        <a href="#m5-metodos">06 Métodos</a>
+        <a href="#m6-ecosistema">07 Ecosistema</a>
         <a href="SOURCES.md">Fuentes y lecturas</a>
       </nav>
     </details>
 
-    <section class="slides" aria-label="Diapositivas del curso">
-      <article class="slide" id="m1-bienvenida">
-        <p class="kicker">MÓDULO 01 · HISTORIA Y RECORRIDO</p>
-        <h2>La IA agéntica es un capítulo reciente de una historia mucho más larga.</h2>
-        <p>Objetivos: situar hitos sin buscar un “primer paper” universal; conectar símbolos, aprendizaje, modelos de lenguaje y sistemas actuales; llegar con un mapa conceptual a las prácticas de desarrollo.</p>
-        <figure class="timeline">
-          <span>fundamentos</span><span>aprendizaje</span><span>LLM</span><span>agentes</span>
-          <figcaption>Recorrido del curso: historia → conceptos → LLM → agentes → métodos → ecosistema.</figcaption>
+    <section class="slides" aria-label="Diapositivas de la presentación">
+      <article class="slide timeline-slide" id="m1-bienvenida">
+        <p class="kicker">SECCIÓN 01 · HISTORIA Y RECORRIDO · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
+        <h2>Historia de la IA: de neuronas lógicas a sistemas de IA agéntica.</h2>
+        <p>Hitos y continuidades: reglas, aprendizaje, LLM y sistemas compuestos.</p>
+        <figure class="archify-diagram archify-timeline" aria-labelledby="history-caption">
+          <iframe src="assets/diagrams/ai-history.html" title="Línea del tiempo Archify sobre la historia de la IA" loading="lazy"></iframe>
+          <figcaption id="history-caption">Cronología Archify de 11 hitos: cada marcador es una contribución; las ideas anteriores no desaparecen.</figcaption>
         </figure>
-        <details><summary>Nota de estudio</summary><p>Es un curso introductorio e independiente; la herramienta propone y la persona conserva criterio y responsabilidad.</p></details>
-      </article>
-
-      <article class="slide" id="m1-1943">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1943</p>
-        <h2>McCulloch y Pitts propusieron en 1943 un modelo lógico de neuronas artificiales.</h2>
-        <p>Su trabajo conectó actividad neuronal idealizada y lógica computable; es un antecedente relevante, no el origen único de toda la disciplina.</p>
-        <p><a href="https://doi.org/10.1007/BF02478259">Leer la fuente primaria (DOI)</a></p>
-      </article>
-
-      <article class="slide" id="m1-1950">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1950</p>
-        <h2>Turing planteó una pregunta operacional sobre máquinas y pensamiento.</h2>
-        <p>El “juego de imitación” estimuló debate filosófico y técnico; no es una prueba definitiva de comprensión o conciencia.</p>
-        <p><a href="https://academic.oup.com/mind/article/LIX/236/433/986238">Leer “Computing Machinery and Intelligence”</a></p>
-      </article>
-
-      <article class="slide" id="m1-dartmouth">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1955–1956</p>
-        <h2>La propuesta de Dartmouth y su encuentro consolidaron el nombre “artificial intelligence”.</h2>
-        <p>Fue un punto de organización del campo, no un único “primer paper” que agote sus orígenes.</p>
-        <figure class="diagram"><span>investigadores</span><b>→</b><span>propuesta</span><b>→</b><span>programa de investigación</span></figure>
-        <p><a href="https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html">Consultar documentos de Dartmouth</a></p>
-      </article>
-
-      <article class="slide" id="m1-perceptron">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1958</p>
-        <h2>El perceptrón popularizó la idea de aprender una frontera de clasificación desde ejemplos.</h2>
-        <p>Fue influyente para redes neuronales tempranas, con límites conocidos que impulsaron nuevas investigaciones.</p>
-      </article>
-
-      <article class="slide" id="m1-simbolica">
-        <h2>Los enfoques simbólicos representaron conocimiento con reglas explícitas.</h2>
-        <p>Sistemas expertos como MYCIN ilustraron reglas especializadas: útiles en un dominio delimitado, costosas de mantener fuera de él.</p>
-        <pre><code>SI fiebre Y cultivo=X → considerar hipótesis
-# una regla no sustituye diagnóstico profesional</code></pre>
-      </article>
-
-      <article class="slide" id="m1-inviernos">
-        <h2>Los inviernos de IA muestran que promesas amplias sin resultados sostenibles reducen apoyo.</h2>
-        <p>Financiación, cómputo, datos y expectativas cambiaron el ritmo del campo. La lección es calibrar afirmaciones con evidencia y condiciones.</p>
-        <details><summary>Autochequeo: ¿por qué importa?</summary><p><strong>Respuesta:</strong> ayuda a evaluar anuncios actuales sin convertir un avance local en una promesa universal.</p></details>
-      </article>
-
-      <article class="slide" id="m1-backprop">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1986</p>
-        <h2>El influyente artículo de 1986 sobre retropropagación facilitó entrenar redes multicapa.</h2>
-        <p>No fue el origen exclusivo de la idea, pero ayudó a hacer más práctica la actualización de pesos en redes con capas internas.</p>
-      </article>
-
-      <article class="slide" id="m1-deepblue">
-        <p class="kicker">LÍNEA DEL TIEMPO · 1997</p>
-        <h2>Deep Blue venció a Kasparov bajo reglas y objetivos definidos de ajedrez.</h2>
-        <p>El hito muestra rendimiento específico extraordinario, no una medida completa de inteligencia general.</p>
-      </article>
-
-      <article class="slide" id="m1-alexnet">
-        <p class="kicker">LÍNEA DEL TIEMPO · 2012</p>
-        <h2>AlexNet mostró el impacto conjunto de redes profundas, datos y aceleración en visión.</h2>
-        <p>Su éxito en ImageNet impulsó el aprendizaje profundo, con costos computacionales y de datos que también deben considerarse.</p>
-      </article>
-
-      <article class="slide" id="m1-transformers">
-        <p class="kicker">LÍNEA DEL TIEMPO · 2017</p>
-        <h2>Los transformers hicieron central la atención para modelar secuencias.</h2>
-        <p>“Attention Is All You Need” describió una arquitectura que influyó en los modelos de lenguaje modernos.</p>
-        <figure class="diagram"><span>tokens</span><b>→</b><span>atención</span><b>→</b><span>siguiente token</span></figure>
-        <p><a href="https://arxiv.org/abs/1706.03762">Leer el artículo de transformers</a></p>
-      </article>
-
-      <article class="slide" id="m1-react">
-        <p class="kicker">LÍNEA DEL TIEMPO · 2022</p>
-        <h2>ReAct articuló razonamiento y acciones como patrón para usar herramientas.</h2>
-        <p>Alternar observación, razonamiento y acción no convierte automáticamente a un modelo en un agente confiable.</p>
-        <p><a href="https://arxiv.org/abs/2210.03629">Leer el artículo ReAct</a></p>
-      </article>
-
-      <article class="slide" id="m1-agentica">
-        <p class="kicker">LÍNEA DEL TIEMPO · ERA ACTUAL</p>
-        <h2>La era agéntica integra modelos, herramientas, memoria y controles en bucles de trabajo.</h2>
-        <p>Los sistemas actuales combinan componentes con distintos riesgos: el avance es de integración y diseño operativo, no la invención reciente de toda noción de agente.</p>
       </article>
 
       <article class="slide" id="m2-fundamentos">
-        <p class="kicker">MÓDULO 02 · FUNDAMENTOS</p>
+        <p class="kicker">SECCIÓN 02 · FUNDAMENTOS · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>Comprender IA evita confundir una interfaz con inteligencia.</h2>
-        <p>Objetivos: distinguir IA, ML, aprendizaje profundo, IA generativa y LLM; reconocer límites; iniciar el ejemplo continuo de un cuestionario Python.</p>
-        <figure class="diagram"><span>problema</span><b>→</b><span>modelo</span><b>→</b><span>respuesta</span><b>→</b><span>verificación humana</span></figure>
+        <p>Las categorías ayudan a ubicar qué hace un sistema, qué no demuestra y dónde interviene la verificación humana.</p>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/ai-response.html" title="Workflow Archify de respuesta de IA con verificación humana" loading="lazy"></iframe>
+          <figcaption>Una respuesta es una propuesta: la verificación humana decide si usarla, corregirla o descartarla.</figcaption>
+        </figure>
       </article>
 
       <article class="slide" id="m2-prerrequisitos">
@@ -152,7 +76,10 @@ Evidencia: 3 preguntas respondidas y explicadas</code></pre>
 
       <article class="slide" id="m2-relaciones">
         <h2>ML aprende patrones; deep learning usa redes con capas; la IA generativa y los LLM son aplicaciones especializadas.</h2>
-        <figure class="diagram three"><span>IA<br>técnicas para tareas</span><span>ML → deep learning<br>patrones → redes multicapa</span><span>generativa → LLM<br>salidas → texto</span><figcaption>Las categorías se relacionan, pero ninguna etiqueta garantiza exactitud ni comprensión.</figcaption></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/ai-relations.html" title="Árbol Archify de relación entre IA, ML, deep learning y LLM" loading="lazy"></iframe>
+          <figcaption>Las categorías se relacionan, pero ninguna etiqueta garantiza exactitud ni comprensión.</figcaption>
+        </figure>
         <p>Un LLM es un tipo de modelo generativo de lenguaje; no toda IA generativa es un LLM y no todo ML es deep learning.</p>
       </article>
 
@@ -167,9 +94,9 @@ Evidencia: 3 preguntas respondidas y explicadas</code></pre>
       </article>
 
       <article class="slide" id="m3-llm">
-        <p class="kicker">MÓDULO 03 · LLM</p>
+        <p class="kicker">SECCIÓN 03 · LLM · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>Un LLM predice continuaciones de tokens dentro de un contexto finito.</h2>
-        <p>Objetivos: explicar token, entrenamiento, inferencia, contexto y alucinación; diseñar revisión para el cuestionario Python.</p>
+        <p>Tokens, entrenamiento, inferencia y contexto explican tanto sus resultados útiles como sus límites.</p>
       </article>
 
       <article class="slide" id="m3-tokens">
@@ -196,15 +123,41 @@ Pide: pregunta, solución y explicación breve</code></pre>
         <details><summary>Autochequeo: ¿respuesta fluida = respuesta cierta?</summary><p><strong>Respuesta:</strong> no; la fluidez lingüística no es evidencia independiente.</p></details>
       </article>
 
+      <article class="slide" id="m3-rag">
+        <p class="kicker">SECCIÓN 04 · RAG · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
+        <h2>RAG acerca fuentes al LLM antes de que redacte una respuesta.</h2>
+        <p>RAG significa <em>generación aumentada por recuperación</em>. Primero busca o recupera fragmentos de fuentes; después los entrega como contexto para que el LLM redacte. No hace falta programar para distinguir sus piezas: fuente, fragmento recuperado, respuesta y revisión.</p>
+        <pre><code>Pregunta: ¿qué dice el reglamento de evaluación?
+RAG: recupera fragmentos de fuentes → LLM redacta → persona contrasta</code></pre>
+        <p>RAG no cambia los pesos del modelo durante la consulta: añade información externa y localizada al contexto.</p>
+      </article>
+
+      <article class="slide" id="m3-rag-limites">
+        <h2>Recuperar un texto no garantiza que la respuesta sea correcta.</h2>
+        <p>Una fuente puede estar desactualizada, el fragmento puede ser incompleto o la búsqueda puede recuperar algo que no responde la pregunta. Pida procedencia: enlace, fecha y fragmento usado; después compruebe que realmente respalda la conclusión.</p>
+        <details><summary>Autochequeo: ¿RAG elimina las alucinaciones?</summary><p><strong>Respuesta:</strong> no. Puede aportar evidencia relevante, pero el modelo aún puede interpretar mal, omitir contexto o redactar una afirmación no respaldada.</p></details>
+      </article>
+
+      <article class="slide" id="m3-geoespacial">
+        <h2>Un caso geoespacial académico empieza por la procedencia, no por un mapa generado.</h2>
+        <p>Para estudiar una pregunta territorial, primero delimite la pregunta, confirme qué datos abiertos, metadatos, licencia y escala son apropiados, y conserve la fuente de cada fragmento recuperado. Copernicus Data Space Ecosystem ilustra catálogos, metadatos y trazabilidad; no sustituye la revisión disciplinar.</p>
+        <pre><code>Pregunta acotada → datos y licencia por confirmar →
+propuesta de análisis → revisión humana → comunicación responsable</code></pre>
+        <p>No infiere conclusiones territoriales, características de personas ni permisos a partir de un resultado de IA. Antes de usar datos reales, confirme autorización institucional, privacidad y contexto local.</p>
+      </article>
+
       <article class="slide" id="m4-agentes">
-        <p class="kicker">MÓDULO 04 · AGENTES</p>
+        <p class="kicker">SECCIÓN 05 · AGENTES · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>Un agente combina modelo, estado, herramientas y una política de ejecución.</h2>
-        <p>Objetivos: separar workflow y agente; entender harness, skills, MCP y orquestación con límites claros.</p>
+        <p>Workflows, harnesses, skills, MCP y orquestación describen piezas distintas de un sistema con límites definidos.</p>
       </article>
 
       <article class="slide" id="m4-workflows">
         <h2>Un workflow fija pasos; un agente decide próximos pasos dentro de límites definidos.</h2>
-        <figure class="diagram split"><span>workflow<br>validar → generar → revisar</span><span>agente<br>observar → decidir → actuar → comprobar</span><figcaption>Para el quiz, un workflow suele bastar si las reglas son estables.</figcaption></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/workflow-agent.html" title="Workflow Archify que compara un workflow fijo con un bucle de agente" loading="lazy"></iframe>
+          <figcaption>Para el quiz, un workflow suele bastar si las reglas son estables; un agente decide el siguiente paso dentro de límites.</figcaption>
+        </figure>
       </article>
 
       <article class="slide" id="m4-harness">
@@ -221,7 +174,10 @@ Pide: pregunta, solución y explicación breve</code></pre>
       <article class="slide" id="m4-mcp">
         <h2>MCP estandariza cómo un cliente descubre y usa capacidades externas; no concede permisos.</h2>
         <p>El protocolo no convierte una herramienta en segura: identidad, autorización, validación y alcance siguen siendo responsabilidades del sistema.</p>
-        <figure class="diagram"><span>cliente</span><b>↔</b><span>servidor MCP</span><b>↔</b><span>herramienta con controles</span></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/mcp-controls.html" title="Arquitectura Archify de MCP y controles del sistema" loading="lazy"></iframe>
+          <figcaption>MCP conecta cliente, servidor y herramienta; identidad, autorización y validación siguen siendo controles del sistema.</figcaption>
+        </figure>
         <p><a href="https://modelcontextprotocol.io">Consultar documentación de MCP</a></p>
       </article>
 
@@ -231,9 +187,9 @@ Pide: pregunta, solución y explicación breve</code></pre>
       </article>
 
       <article class="slide" id="m5-metodos">
-        <p class="kicker">MÓDULO 05 · MÉTODOS</p>
+        <p class="kicker">SECCIÓN 06 · MÉTODOS · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>SDD, ODD y RDD tienen propósitos distintos para convertir intención en evidencia revisable.</h2>
-        <p>Objetivos: especificar el quiz Python, administrar incertidumbre y obtener evidencia independiente sin confundir estos métodos con una secuencia universal.</p>
+        <p>El recorrido compara cómo cada método trata la ambigüedad, la incertidumbre y la evidencia sin imponer una secuencia universal.</p>
       </article>
 
       <article class="slide" id="m5-sdd">
@@ -246,7 +202,10 @@ explica cada error frecuente.</code></pre>
 
       <article class="slide" id="m5-odd">
         <h2>ODD significa Organic Driven Development: adapta el esfuerzo al riesgo y a la incertidumbre.</h2>
-        <figure class="timeline seven"><span>Autorizar</span><span>Explorar</span><span>Resolver incertidumbre</span><span>Clasificar</span><span>Registrar trabajo sustancial</span><span>Implementar y verificar</span><span>Cerrar</span><figcaption>Fases oficiales descritas por la documentación de Gentle AI; no son pasos inventados ni sustituyen las decisiones humanas.</figcaption></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/odd-phases.html" title="Workflow Archify de las siete fases ODD" loading="lazy"></iframe>
+          <figcaption>Las siete fases oficiales: Autorizar, Explorar, Resolver incertidumbre, Clasificar, Registrar trabajo sustancial, Implementar y verificar y Cerrar. No sustituyen decisiones humanas.</figcaption>
+        </figure>
         <p><a href="https://github.com/Gentleman-Programming/gentle-ai/blob/main/docs/usage.md">Leer documentación ODD/RDD de Gentle AI</a></p>
       </article>
 
@@ -257,9 +216,9 @@ explica cada error frecuente.</code></pre>
       </article>
 
       <article class="slide" id="m6-ecosistema">
-        <p class="kicker">MÓDULO 06 · ECOSISTEMA</p>
+        <p class="kicker">SECCIÓN 07 · ECOSISTEMA · <time datetime="2026-12-02">Revisado: 2 dic. 2026</time></p>
         <h2>El ecosistema coordina prácticas, no transfiere responsabilidad al modelo.</h2>
-        <p>Objetivos: ubicar Gentle AI, Gentle Shell y Engram sin inventar comandos, versiones o capacidades.</p>
+        <p>Gentle AI, Gentle Shell y Engram se sitúan aquí según sus descripciones públicas, sin asumir comandos, versiones o capacidades.</p>
       </article>
 
       <article class="slide" id="m6-libro">
@@ -281,7 +240,10 @@ explica cada error frecuente.</code></pre>
 
       <article class="slide" id="m6-engram">
         <h2>Engram se describe públicamente como memoria persistente agnóstica al agente, distinta de los pesos del modelo.</h2>
-        <figure class="diagram split"><span>pesos del modelo<br>parámetros entrenados</span><span>memoria persistente<br>hechos o contexto guardados</span></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/model-memory.html" title="Arquitectura Archify de pesos del modelo y memoria persistente" loading="lazy"></iframe>
+          <figcaption>Los pesos entrenados no son memoria persistente: la memoria aporta contexto a la inferencia y requiere criterios de privacidad, vigencia y procedencia.</figcaption>
+        </figure>
         <p>Guardar memoria requiere criterios de privacidad, vigencia y procedencia.</p>
         <p><a href="https://github.com/Gentleman-Programming/engram">Abrir README de Engram</a></p>
       </article>
@@ -290,6 +252,8 @@ explica cada error frecuente.</code></pre>
         <h2>El criterio final es una cadena de evidencia, no una respuesta impresionante.</h2>
         <p>Para el quiz Python: defina aceptación, genere un borrador, ejecute el código, explique resultados, revise de forma independiente y decida explícitamente qué entregar.</p>
         <details open><summary>Chequeo final</summary><p><strong>¿Qué harás primero?</strong> Escribir un objetivo verificable y una condición de aceptación antes de pedir generación.</p></details>
+        <p>Continúe con la <a href="assets/podcasts/index.html">serie temática de podcasts y guiones de locución</a>; los seis episodios mantienen las fuentes y los límites explicados en esta presentación.</p>
+        <p>Practique con el <a href="assets/labs/README.md">catálogo de laboratorios y rúbricas</a>, incluido el diseño prospectivo de un caso geoespacial académico.</p>
         <p>Autor: <a href="https://statick88.github.io">Diego Medardo Saavedra García</a>.</p>
       </article>
     </section>
