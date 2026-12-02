@@ -46,7 +46,7 @@ T13 | S20–S21 | delegated | done | Strengthened Spanish IA foundations and bri
 T14 | S22 | delegated | done | Added a Spanish catalog of three laboratories with rubrics, evidence and evaluation criteria. Commit: 406077a.
 T15 | S23–S24 | inline | done | Added per-module review dates and an academic data/geospatial example with provenance and human-review limits. Commit: 406077a.
 T16 | S20–S24 | inline | done | Verified behavior, accessibility, content and all new learning materials: 21 Node tests, syntax, browser regression and diff check pass. Commit: 406077a.
-T17 | S25 | inline | in_progress | Apply the chosen original Signal grid direction from `design/secwing-inspired/02-signal-grid.html` to the presentation without copying brand assets or content. Commit: pending.
+T17 | S25 | inline | done | Applied the chosen original Signal grid direction from `design/secwing-inspired/02-signal-grid.html` to the presentation without copying brand assets or content. Commit: 8ec9b93.
 
 ## Log
 L1. Original request: "Vamos a crear una seccion exclusivamente de AI, donde conversemos de los temas mas importantes en la actualidad, basado en gentleman programing book, gentle-ai, gentle-shell, engram, vamos a explicar los conceptos de: inteligencia artificial, tipos de inteligencia artificial, inteligencia artificial generativa, cuando los conceptos esten claros vamos a explicar los conceptos de llm, y aterrizamos en los conceptos actuales como hardness, skill, mcp, agentes, orquestador, cuando esto este claro empezamos a explicar todo el ecosistema de gentle-ai y gentle-shell, lo haremos en html, css, javascript y lo integraremos al ebook mediante un link quiero que lo crees como un curso aparte mediante una presentacion web, lo subiremos a un repositorio por aparte y lo anexaremos al curso"
@@ -94,3 +94,4 @@ L42. User selected: "Sí, implementar todo".
 L43. T13–T16 completed: Spanish foundations → LLM → RAG → agents bridge, three rubric-based laboratories, per-module review dates, and a provenance-first academic geospatial planning case. Full checks passed: 21 Node tests, syntax, Chrome regression at 320/390/768/1440, and git diff --check.
 L44. User requested adoption of the visual direction from https://secwing.academy/cursos/introduccion-ctf/leccion/bienvenida. We will derive a high-level visual language only and not copy its logo, branded artwork, text or other protected assets.
 L45. Design handoff started for `design/secwing-inspired/02-signal-grid.html` (Signal grid); it is the chosen artboard and the other artboards remain alternatives.
+L46. Signal grid applied and verified locally: desktop navigation rail, compact responsive menu, visible focus, reduced motion, print and no-JavaScript reading preserved. Commit: 8ec9b93.
