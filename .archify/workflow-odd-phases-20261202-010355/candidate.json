@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "ODD: siete fases para adaptar el trabajo",
+    "locale": "es",
+    "output": "assets/diagrams/odd-phases.html",
+    "quality_profile": "showcase",
+    "legend": { "mode": "hidden" }
+  },
+  "lanes": [
+    { "id": "proceso", "label": "Proceso ODD" }
+  ],
+  "mainPath": ["autorizar", "explorar", "resolver", "clasificar", "registrar", "implementar", "cerrar"],
+  "nodes": [
+    { "id": "autorizar", "lane": "proceso", "col": 0, "type": "security", "label": "Autorizar" },
+    { "id": "explorar", "lane": "proceso", "col": 1, "type": "frontend", "label": "Explorar" },
+    { "id": "resolver", "lane": "proceso", "col": 2, "type": "backend", "label": "Resolver incertidumbre" },
+    { "id": "clasificar", "lane": "proceso", "col": 3, "type": "backend", "label": "Clasificar" },
+    { "id": "registrar", "lane": "proceso", "col": 4, "type": "database", "label": "Registrar trabajo sustancial" },
+    { "id": "implementar", "lane": "proceso", "col": 5, "type": "messagebus", "label": "Implementar y verificar" },
+    { "id": "cerrar", "lane": "proceso", "col": 5, "type": "external", "label": "Cerrar", "yOffset": 105 }
+  ],
+  "edges": [
+    { "from": "autorizar", "to": "explorar", "role": "main", "variant": "emphasis" },
+    { "from": "explorar", "to": "resolver", "role": "main" },
+    { "from": "resolver", "to": "clasificar", "role": "main" },
+    { "from": "clasificar", "to": "registrar", "role": "main" },
+    { "from": "registrar", "to": "implementar", "role": "main" },
+    { "from": "implementar", "to": "cerrar", "role": "main", "variant": "emphasis" }
+  ]
+}

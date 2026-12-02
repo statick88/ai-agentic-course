@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "88122002-8ffc-4caf-a8af-336b01d88d51",
+  "status": "current",
+  "command": "deliver",
+  "type": "tree",
+  "input": "/Users/statick/dev/courses/ai-agentic-course/.archify/tree-ai-relations-20261202-010355/candidate.json",
+  "output": "/Users/statick/dev/courses/ai-agentic-course/assets/diagrams/ai-relations.html",
+  "specification": {
+    "sha256": "cd5df171ad2931f1b80aaa57e14e549bcb23fa839d3a1eb55ec65f63401e4251",
+    "bytes": 818
+  },
+  "artifact": {
+    "sha256": "96006ec9ced519a120cea9ed3fe62f490a97dfb663495ca2e3e570206599571b",
+    "bytes": 928668
+  }
+}

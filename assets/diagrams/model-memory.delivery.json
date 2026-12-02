@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "c9ccc3da-6911-4617-a866-b7f28ca4018c",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/Users/statick/dev/courses/ai-agentic-course/.archify/architecture-model-memory-20261202-010355/candidate.json",
+  "output": "/Users/statick/dev/courses/ai-agentic-course/assets/diagrams/model-memory.html",
+  "specification": {
+    "sha256": "85e2a3e0f4cdb382aceee2d27dfebecc88ab5de60d65640fed109b9e4c1a059f",
+    "bytes": 1277
+  },
+  "artifact": {
+    "sha256": "4803aea4b1c0c21d8305cc978b537b44ac8a99cb0fcad6d53969cf41a79c5a1c",
+    "bytes": 929131
+  }
+}

@@ -33,7 +33,7 @@ node --check app.js
 node --check navigation.js
 ```
 
-Las pruebas cubren el contrato de navegación y la estructura/contenido de la presentación.
+Las pruebas cubren el contrato de navegación, la estructura/contenido, la integración de los siete artefactos Archify y el acceso a la serie temática de podcasts.
 
 Para ejecutar la regresión en un navegador Chromium ya instalado, sin instalar paquetes:
 
@@ -45,7 +45,7 @@ Comprueba navegación, foco, enlaces internos, lectura accesible, fases ODD y au
 
 ## Tipografía
 
-La presentación usa una composición minimalista oscura con acentos cian y **Fira Code Nerd Font** autoalojada, en regular y negrita. No exige instalar fuentes ni usa un CDN. La [procedencia, revisión fijada, licencia y sumas de integridad](assets/fonts/README.md) acompañan los archivos; el texto conserva una fuente alternativa durante la carga.
+La presentación usa una composición minimalista oscura con acentos cian y **Fira Code Nerd Font** autoalojada, en regular y negrita. Los siete diagramas conceptuales son artefactos HTML de Archify integrados como vistas responsivas; sus candidatos y recibos de validación se conservan en `.archify/` y `assets/diagrams/`. No exige instalar fuentes ni usa un CDN. La [procedencia, revisión fijada, licencia y sumas de integridad](assets/fonts/README.md) acompañan los archivos; el texto conserva una fuente alternativa durante la carga.
 
 ## Autor y contacto
 

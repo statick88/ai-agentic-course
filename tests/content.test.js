@@ -5,6 +5,7 @@ const fs = require('node:fs');
 const html = fs.readFileSync('index.html', 'utf8');
 const readme = fs.readFileSync('README.md', 'utf8');
 const sources = fs.readFileSync('SOURCES.md', 'utf8');
+const historyDiagram = fs.readFileSync('assets/diagrams/ai-history.html', 'utf8');
 
 function positionOf(id) {
   return html.indexOf(`id="${id}"`);
@@ -39,6 +40,7 @@ test('la presentación no impone objetivos por módulo', () => {
   }
   const history = html.match(/<article class="slide timeline-slide" id="m1-bienvenida">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(history, 'la cronología existe');
+  assert.match(history, /assets\/diagrams\/ai-history\.html/);
   assert.doesNotMatch(history, /Objetivo ampliado/i);
 });
 
@@ -51,28 +53,38 @@ test('la historia es una única línea del tiempo antes de fundamentos', () => {
   const history = html.match(/<article class="slide timeline-slide" id="m1-bienvenida">([\s\S]*?)<\/article>/)?.[1];
   assert.ok(history, 'la historia permanece anclada en m1-bienvenida');
   assert.equal((html.match(/<article class="[^"]*\bslide\b[^"]*" id="m1-/g) || []).length, 1);
-  for (const milestone of ['1943', 'McCulloch', 'Pitts', '1950', 'Turing', '1955', '1956', 'Dartmouth', '1958', 'perceptrón', 'simbólicos', 'sistemas expertos', 'inviernos', '1986', 'retropropagación', '1997', 'Deep Blue', '2012', 'AlexNet', '2017', 'Transformer', '2018–2022', 'LLM', '2022', 'ReAct', 'agéntica']) {
-    assert.match(history, new RegExp(milestone, 'i'));
+  assert.match(history, /<iframe src="assets\/diagrams\/ai-history\.html"/);
+  for (const milestone of ['1943', 'McCulloch', 'Pitts', '1950', 'Turing', '1955', '1956', 'Dartmouth', '1958', 'Perceptrón', 'Reglas e inviernos', '1986', 'Retropropagación', '1997', 'Deep Blue', '2012', 'AlexNet', '2017', 'Transformer', '2018–2022', 'LLM', '2022', 'ReAct', 'agénticos']) {
+    assert.match(historyDiagram, new RegExp(milestone, 'i'));
   }
-  for (const source of ['10.1007/BF02478259', 'academic.oup.com/mind', 'dartmouth', '1706.03762', '2210.03629']) {
-    assert.match(history, new RegExp(source, 'i'));
-  }
-  assert.match(history, /no fue el origen exclusivo/i);
-  assert.match(history, /no la invención reciente/i);
   assert.doesNotMatch(html, /id="m1-(1943|1950|dartmouth|perceptron|simbolica|inviernos|backprop|deepblue|alexnet|transformers|react|agentica)"/);
 });
 
 test('enseña las siete fases ODD oficiales y separa SDD, ODD y RDD', () => {
   const phases = ['Autorizar', 'Explorar', 'Resolver incertidumbre', 'Clasificar', 'Registrar trabajo sustancial', 'Implementar y verificar', 'Cerrar'];
-  for (const phase of phases) assert.match(html, new RegExp(`>${phase}<`));
+  for (const phase of phases) assert.match(html, new RegExp(phase));
   assert.match(html, /SDD significa Spec-Driven Development/);
   assert.match(html, /ODD significa Organic Driven Development/);
   assert.match(html, /RDD significa Receipt-Driven Development/);
   assert.doesNotMatch(html, /entender<\/span><span>definir/i);
 });
 
+test('todos los diagramas conceptuales integran artefactos Archify', () => {
+  const artifacts = ['ai-history', 'ai-response', 'ai-relations', 'workflow-agent', 'mcp-controls', 'odd-phases', 'model-memory'];
+  assert.equal((html.match(/<iframe src="assets\/diagrams\//g) || []).length, artifacts.length);
+  assert.doesNotMatch(html, /<figure class="diagram/);
+  for (const artifact of artifacts) {
+    assert.match(html, new RegExp(`assets/diagrams/${artifact}\\.html`));
+    assert.ok(fs.existsSync(`assets/diagrams/${artifact}.html`), `${artifact} existe`);
+    assert.match(fs.readFileSync(`assets/diagrams/${artifact}.finalize-summary.json`, 'utf8'), /"ok": true/);
+  }
+});
+
 test('el contenido cubre hitos, aprendizaje profundo y límites operativos', () => {
-  for (const term of ['McCulloch', 'Turing', 'Dartmouth', '1958', '1986', 'Transformer', 'ReAct', 'MCP', 'Engram', 'deep learning']) {
+  for (const term of ['McCulloch', 'Turing', 'Dartmouth', '1958', '1986', 'Transformer', 'ReAct']) {
+    assert.match(historyDiagram, new RegExp(term, 'i'));
+  }
+  for (const term of ['MCP', 'Engram', 'deep learning']) {
     assert.match(html, new RegExp(term, 'i'));
   }
   assert.match(html, /no concede permisos/i);

@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Workflow fijo y bucle de agente",
+    "locale": "es",
+    "output": "assets/diagrams/workflow-agent.html",
+    "quality_profile": "showcase",
+    "legend": { "mode": "hidden" }
+  },
+  "lanes": [
+    { "id": "workflow", "label": "Workflow" },
+    { "id": "agente", "label": "Agente" },
+    { "id": "control", "label": "Control", "variant": "exception" }
+  ],
+  "groups": [
+    { "id": "bucle", "label": "repite dentro de límites", "lane": "agente", "fromCol": 1, "toCol": 4, "variant": "emphasis" }
+  ],
+  "mainPath": ["validar", "generar", "revisar"],
+  "nodes": [
+    { "id": "validar", "lane": "workflow", "col": 0, "type": "security", "label": "Validar", "sublabel": "reglas estables" },
+    { "id": "generar", "lane": "workflow", "col": 2, "type": "backend", "label": "Generar", "sublabel": "paso definido" },
+    { "id": "revisar", "lane": "workflow", "col": 4, "type": "security", "label": "Revisar", "sublabel": "resultado" },
+    { "id": "observar", "lane": "agente", "col": 1, "type": "frontend", "label": "Observar", "sublabel": "estado y contexto" },
+    { "id": "decidir", "lane": "agente", "col": 2, "type": "backend", "label": "Decidir", "sublabel": "siguiente paso" },
+    { "id": "actuar", "lane": "agente", "col": 3, "type": "messagebus", "label": "Actuar", "sublabel": "herramienta o respuesta" },
+    { "id": "comprobar", "lane": "agente", "col": 4, "type": "security", "label": "Comprobar", "sublabel": "evidencia" },
+    { "id": "limite", "lane": "control", "col": 4, "type": "security", "label": "Límite", "sublabel": "permiso o parada" }
+  ],
+  "edges": [
+    { "from": "validar", "to": "generar", "role": "main", "variant": "emphasis" },
+    { "from": "generar", "to": "revisar", "role": "main" },
+    { "from": "observar", "to": "decidir", "role": "main", "variant": "emphasis" },
+    { "from": "decidir", "to": "actuar", "label": "elige", "role": "main" },
+    { "from": "actuar", "to": "comprobar", "role": "main" },
+    { "from": "comprobar", "to": "observar", "label": "siguiente ciclo", "role": "return", "variant": "dashed" },
+    { "from": "comprobar", "to": "limite", "label": "si requiere control", "role": "branch", "variant": "security", "route": "drop" }
+  ]
+}

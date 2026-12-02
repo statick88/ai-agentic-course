@@ -68,21 +68,22 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   justify-content: center;
 }
 .slide p { max-width: 70ch; font-size: clamp(1rem, 1.8vw, 1.2rem); }
-.diagram, .timeline {
-  display: flex;
-  align-items: center;
-  gap: .7rem;
-  flex-wrap: wrap;
+.archify-diagram {
+  width: min(100%, 64rem);
   margin: 1rem 0;
-  max-width: 52rem;
+  border-block: 1px solid var(--line);
+  background: var(--surface);
 }
-.diagram span, .timeline span { border-bottom: 1px solid var(--line); padding: .35rem 0; color: var(--ink); text-align: center; }
-.diagram b { color: var(--cyan); }
-.diagram figcaption, .timeline figcaption { width: 100%; font-size: .85rem; }
-.three span, .split span { flex: 1; }
-.split { justify-content: space-between; }
-.seven { gap: .5rem; }
-.seven span { font-size: .78rem; }
+.archify-diagram iframe {
+  display: block;
+  width: 100%;
+  height: clamp(19rem, 42vh, 27rem);
+  border: 0;
+  background: var(--bg);
+  color-scheme: dark;
+}
+.archify-diagram.archify-timeline iframe { height: clamp(18rem, 34vh, 24rem); }
+.archify-diagram figcaption { padding: .6rem .75rem; font-size: .85rem; }
 pre { max-width: 48rem; overflow: auto; background: var(--surface); border-block: 1px solid var(--line); padding: 1rem; color: var(--ink); }
 details { max-width: 65ch; margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .75rem; }
 summary { cursor: pointer; }
@@ -168,9 +169,8 @@ summary { cursor: pointer; }
 
 @media (max-width: 38rem) {
   .slide { min-height: auto; }
-  .diagram { align-items: stretch; }
-  .diagram b { display: none; }
-  .diagram span { width: 100%; }
+  .archify-diagram iframe { height: 20rem; }
+  .archify-diagram.archify-timeline iframe { height: 19rem; }
   .js .topbar { padding-block: .35rem; }
   .js .controls { gap: .35rem; }
   .js .controls span { order: -1; width: 100%; margin: 0; }
@@ -187,5 +187,6 @@ summary { cursor: pointer; }
   .slide, .fragment { animation: none !important; }
   .controls, .js .controls, .module-menu, .skip-link { display: none; }
   .source-access, .js .source-access { display: block; }
-  .diagram span, .timeline span { border-color: #555; }
+  .archify-diagram { border-color: #555; }
+  .archify-diagram iframe { background: #fff; }
 }

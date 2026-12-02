@@ -38,21 +38,9 @@
         <p class="kicker">SECCIÓN 01 · HISTORIA Y RECORRIDO</p>
         <h2>Historia de la IA: de neuronas lógicas a sistemas de IA agéntica.</h2>
         <p>Hitos y continuidades: reglas, aprendizaje, LLM y sistemas compuestos.</p>
-        <figure class="history-timeline" aria-labelledby="history-caption">
-          <ol class="timeline-events">
-            <li><time datetime="1943">1943</time><h3>Neuronas lógicas</h3><details><summary>Contexto y fuente</summary><p>McCulloch y Pitts conectaron actividad neuronal idealizada y lógica computable: un antecedente relevante, no el origen único de la disciplina. <a href="https://doi.org/10.1007/BF02478259">Fuente primaria (DOI)</a>.</p></details></li>
-            <li><time datetime="1950">1950</time><h3>Pregunta de Turing</h3><details><summary>Contexto y fuente</summary><p>El “juego de imitación” abrió una pregunta operacional sobre máquinas y pensamiento; no es una prueba definitiva de comprensión o conciencia. <a href="https://academic.oup.com/mind/article/LIX/236/433/986238">“Computing Machinery and Intelligence”</a>.</p></details></li>
-            <li><time datetime="1955">1955–1956</time><h3>Dartmouth</h3><details><summary>Contexto y fuente</summary><p>La propuesta de 1955 y el encuentro de 1956 consolidaron el nombre “artificial intelligence”: un punto de organización, no un único “primer paper”. <a href="https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html">Documentos de Dartmouth</a>.</p></details></li>
-            <li><time datetime="1958">1958</time><h3>Perceptrón</h3><details><summary>Contexto y fuente</summary><p>Popularizó aprender una frontera de clasificación desde ejemplos; sus límites conocidos impulsaron investigación posterior. <a href="https://doi.org/10.1037/h0042519">Rosenblatt, “The Perceptron”</a>.</p></details></li>
-            <li><time datetime="1970">1970–1980</time><h3>Reglas e inviernos</h3><details><summary>Contexto y fuente</summary><p>Los enfoques simbólicos y sistemas expertos hicieron explícito el conocimiento; los inviernos de IA enfriaron promesas sin resultados sostenibles. MYCIN ilustra reglas útiles en dominios delimitados y costosas de mantener. <a href="https://pubmed.ncbi.nlm.nih.gov/7110796/">Revisión de MYCIN</a>.</p></details></li>
-            <li><time datetime="1986">1986</time><h3>Retropropagación</h3><details><summary>Contexto y fuente</summary><p>El influyente artículo de 1986 ayudó a hacer más práctico entrenar redes multicapa; no fue el origen exclusivo de la idea. <a href="https://www.nature.com/articles/323533a0">Artículo en Nature</a>.</p></details></li>
-            <li><time datetime="1997">1997</time><h3>Deep Blue</h3><details><summary>Contexto y fuente</summary><p>Venció a Kasparov bajo reglas y objetivos de ajedrez: rendimiento específico extraordinario, no inteligencia general. <a href="https://www.ibm.com/history/deep-blue">Historia de IBM</a>.</p></details></li>
-            <li><time datetime="2012">2012</time><h3>AlexNet</h3><details><summary>Contexto y fuente</summary><p>Mostró el impacto de redes profundas, datos y aceleración en visión; también visibilizó costos de cómputo y datos. <a href="https://dl.acm.org/doi/10.1145/3065386">Artículo de AlexNet</a>.</p></details></li>
-            <li><time datetime="2017">2017</time><h3>Transformer</h3><details><summary>Contexto y fuente</summary><p>La atención pasó a ser central para modelar secuencias e influyó en los modelos de lenguaje modernos. <a href="https://arxiv.org/abs/1706.03762">“Attention Is All You Need”</a>.</p></details></li>
-            <li><time datetime="2018">2018–2022</time><h3>Expansión de LLM</h3><details><summary>Contexto y fuente</summary><p>La escala amplió capacidades generativas y necesidades de evaluación y control; no garantiza veracidad ni comprensión. <a href="https://arxiv.org/abs/2005.14165">GPT-3</a>.</p></details></li>
-            <li><time datetime="2022">2022</time><h3>ReAct y sistemas</h3><details><summary>Contexto y fuente</summary><p>ReAct articuló razonamiento y acciones para usar herramientas. Los sistemas agénticos integran modelo, memoria, herramientas y controles: integración y diseño operativo, no la invención reciente de los agentes. <a href="https://arxiv.org/abs/2210.03629">Artículo ReAct</a>.</p></details></li>
-          </ol>
-          <figcaption id="history-caption">Cada marcador es una contribución: las ideas anteriores no desaparecen.</figcaption>
+        <figure class="archify-diagram archify-timeline" aria-labelledby="history-caption">
+          <iframe src="assets/diagrams/ai-history.html" title="Línea del tiempo Archify sobre la historia de la IA" loading="lazy"></iframe>
+          <figcaption id="history-caption">Cronología Archify de 11 hitos: cada marcador es una contribución; las ideas anteriores no desaparecen.</figcaption>
         </figure>
       </article>
 
@@ -60,7 +48,10 @@
         <p class="kicker">SECCIÓN 02 · FUNDAMENTOS</p>
         <h2>Comprender IA evita confundir una interfaz con inteligencia.</h2>
         <p>Las categorías ayudan a ubicar qué hace un sistema, qué no demuestra y dónde interviene la verificación humana.</p>
-        <figure class="diagram"><span>problema</span><b>→</b><span>modelo</span><b>→</b><span>respuesta</span><b>→</b><span>verificación humana</span></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/ai-response.html" title="Workflow Archify de respuesta de IA con verificación humana" loading="lazy"></iframe>
+          <figcaption>Una respuesta es una propuesta: la verificación humana decide si usarla, corregirla o descartarla.</figcaption>
+        </figure>
       </article>
 
       <article class="slide" id="m2-prerrequisitos">
@@ -84,7 +75,10 @@ Evidencia: 3 preguntas respondidas y explicadas</code></pre>
 
       <article class="slide" id="m2-relaciones">
         <h2>ML aprende patrones; deep learning usa redes con capas; la IA generativa y los LLM son aplicaciones especializadas.</h2>
-        <figure class="diagram three"><span>IA<br>técnicas para tareas</span><span>ML → deep learning<br>patrones → redes multicapa</span><span>generativa → LLM<br>salidas → texto</span><figcaption>Las categorías se relacionan, pero ninguna etiqueta garantiza exactitud ni comprensión.</figcaption></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/ai-relations.html" title="Árbol Archify de relación entre IA, ML, deep learning y LLM" loading="lazy"></iframe>
+          <figcaption>Las categorías se relacionan, pero ninguna etiqueta garantiza exactitud ni comprensión.</figcaption>
+        </figure>
         <p>Un LLM es un tipo de modelo generativo de lenguaje; no toda IA generativa es un LLM y no todo ML es deep learning.</p>
       </article>
 
@@ -136,7 +130,10 @@ Pide: pregunta, solución y explicación breve</code></pre>
 
       <article class="slide" id="m4-workflows">
         <h2>Un workflow fija pasos; un agente decide próximos pasos dentro de límites definidos.</h2>
-        <figure class="diagram split"><span>workflow<br>validar → generar → revisar</span><span>agente<br>observar → decidir → actuar → comprobar</span><figcaption>Para el quiz, un workflow suele bastar si las reglas son estables.</figcaption></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/workflow-agent.html" title="Workflow Archify que compara un workflow fijo con un bucle de agente" loading="lazy"></iframe>
+          <figcaption>Para el quiz, un workflow suele bastar si las reglas son estables; un agente decide el siguiente paso dentro de límites.</figcaption>
+        </figure>
       </article>
 
       <article class="slide" id="m4-harness">
@@ -153,7 +150,10 @@ Pide: pregunta, solución y explicación breve</code></pre>
       <article class="slide" id="m4-mcp">
         <h2>MCP estandariza cómo un cliente descubre y usa capacidades externas; no concede permisos.</h2>
         <p>El protocolo no convierte una herramienta en segura: identidad, autorización, validación y alcance siguen siendo responsabilidades del sistema.</p>
-        <figure class="diagram"><span>cliente</span><b>↔</b><span>servidor MCP</span><b>↔</b><span>herramienta con controles</span></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/mcp-controls.html" title="Arquitectura Archify de MCP y controles del sistema" loading="lazy"></iframe>
+          <figcaption>MCP conecta cliente, servidor y herramienta; identidad, autorización y validación siguen siendo controles del sistema.</figcaption>
+        </figure>
         <p><a href="https://modelcontextprotocol.io">Consultar documentación de MCP</a></p>
       </article>
 
@@ -178,7 +178,10 @@ explica cada error frecuente.</code></pre>
 
       <article class="slide" id="m5-odd">
         <h2>ODD significa Organic Driven Development: adapta el esfuerzo al riesgo y a la incertidumbre.</h2>
-        <figure class="timeline seven"><span>Autorizar</span><span>Explorar</span><span>Resolver incertidumbre</span><span>Clasificar</span><span>Registrar trabajo sustancial</span><span>Implementar y verificar</span><span>Cerrar</span><figcaption>Fases oficiales descritas por la documentación de Gentle AI; no son pasos inventados ni sustituyen las decisiones humanas.</figcaption></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/odd-phases.html" title="Workflow Archify de las siete fases ODD" loading="lazy"></iframe>
+          <figcaption>Las siete fases oficiales: Autorizar, Explorar, Resolver incertidumbre, Clasificar, Registrar trabajo sustancial, Implementar y verificar y Cerrar. No sustituyen decisiones humanas.</figcaption>
+        </figure>
         <p><a href="https://github.com/Gentleman-Programming/gentle-ai/blob/main/docs/usage.md">Leer documentación ODD/RDD de Gentle AI</a></p>
       </article>
 
@@ -213,7 +216,10 @@ explica cada error frecuente.</code></pre>
 
       <article class="slide" id="m6-engram">
         <h2>Engram se describe públicamente como memoria persistente agnóstica al agente, distinta de los pesos del modelo.</h2>
-        <figure class="diagram split"><span>pesos del modelo<br>parámetros entrenados</span><span>memoria persistente<br>hechos o contexto guardados</span></figure>
+        <figure class="archify-diagram">
+          <iframe src="assets/diagrams/model-memory.html" title="Arquitectura Archify de pesos del modelo y memoria persistente" loading="lazy"></iframe>
+          <figcaption>Los pesos entrenados no son memoria persistente: la memoria aporta contexto a la inferencia y requiere criterios de privacidad, vigencia y procedencia.</figcaption>
+        </figure>
         <p>Guardar memoria requiere criterios de privacidad, vigencia y procedencia.</p>
         <p><a href="https://github.com/Gentleman-Programming/engram">Abrir README de Engram</a></p>
       </article>

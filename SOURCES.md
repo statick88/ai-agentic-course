@@ -19,6 +19,10 @@ Esta presentación está escrita de forma independiente. Las fuentes siguientes 
 
 Las descripciones se mantienen deliberadamente conservadoras: esta presentación no afirma versiones, comandos instalados ni permisos que las fuentes no documenten.
 
+## Diagramas
+
+- Archify: artefactos nativos para la cronología, workflows, árbol de conceptos y arquitecturas de esta presentación. Los candidatos y recibos de validación están incluidos en `.archify/` y `assets/diagrams/`; no son fuentes de las afirmaciones históricas o de producto.
+
 ## Lectura pública complementaria
 
 - *The Amazing Gentleman Programming Book*, capítulo 20, “De Token a Agente”. https://the-amazing-gentleman-programming-book.vercel.app/es/book/Chapter20_From-Token-to-Agent

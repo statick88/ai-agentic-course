@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Respuesta de IA con verificación humana",
+    "locale": "es",
+    "output": "assets/diagrams/ai-response.html",
+    "quality_profile": "showcase",
+    "legend": { "mode": "hidden" }
+  },
+  "lanes": [
+    { "id": "persona", "label": "Persona" },
+    { "id": "sistema", "label": "Sistema de IA" },
+    { "id": "control", "label": "Control humano", "variant": "exception" }
+  ],
+  "mainPath": ["problema", "modelo", "respuesta", "verificar", "decision"],
+  "nodes": [
+    { "id": "problema", "lane": "persona", "col": 0, "type": "external", "label": "Problema", "sublabel": "pregunta y contexto" },
+    { "id": "modelo", "lane": "sistema", "col": 1, "type": "backend", "label": "Modelo", "sublabel": "aplica su diseño" },
+    { "id": "respuesta", "lane": "sistema", "col": 3, "type": "frontend", "label": "Respuesta", "sublabel": "resultado propuesto" },
+    { "id": "verificar", "lane": "control", "col": 4, "type": "security", "label": "Verificar", "sublabel": "fuentes, pruebas y límites" },
+    { "id": "decision", "lane": "persona", "col": 5, "type": "external", "label": "Decisión", "sublabel": "usar, corregir o descartar" }
+  ],
+  "edges": [
+    { "from": "problema", "to": "modelo", "label": "define la tarea", "role": "main", "variant": "emphasis" },
+    { "from": "modelo", "to": "respuesta", "label": "genera una propuesta", "role": "main" },
+    { "from": "respuesta", "to": "verificar", "label": "requiere evidencia", "role": "main", "variant": "security" },
+    { "from": "verificar", "to": "decision", "label": "informa el criterio", "role": "main", "variant": "emphasis" }
+  ]
+}

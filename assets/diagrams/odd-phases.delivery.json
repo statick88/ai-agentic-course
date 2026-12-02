@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "8f421cbd-e47e-4903-936e-1495691627e3",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "/Users/statick/dev/courses/ai-agentic-course/.archify/workflow-odd-phases-20261202-010355/candidate.json",
+  "output": "/Users/statick/dev/courses/ai-agentic-course/assets/diagrams/odd-phases.html",
+  "specification": {
+    "sha256": "821c8f4edc6b3297085ba003fdc39543b40e38e9abdc563701ed16f1bba6ebd1",
+    "bytes": 1646
+  },
+  "artifact": {
+    "sha256": "770d3d939cdbf80c97c8da6999dad0b50b5b1dd0cb8f050ba252b939ff66161a",
+    "bytes": 927295
+  }
+}

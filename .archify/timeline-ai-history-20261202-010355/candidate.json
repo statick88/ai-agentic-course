@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "diagram_type": "timeline",
+  "meta": {
+    "title": "Historia de la IA",
+    "subtitle": "Hitos etiquetados por su año documentado; las fechas de eje ubican cada año para una lectura cronológica.",
+    "locale": "es",
+    "output": "assets/diagrams/ai-history.html",
+    "evidence": "observed",
+    "quality_profile": "showcase",
+    "legend": { "mode": "hidden" }
+  },
+  "layout": { "width": 1120, "breaks": "auto" },
+  "lanes": [
+    { "id": "fundamentos", "label": "Fundamentos" },
+    { "id": "aprendizaje", "label": "Aprendizaje" },
+    { "id": "sistemas", "label": "Sistemas" }
+  ],
+  "events": [
+    { "id": "neurona-logica", "at": "1943-01-01T00:00:00Z", "title": "1943 · Neuronas lógicas", "detail": "McCulloch y Pitts relacionan neuronas idealizadas y lógica computable.", "lane": "fundamentos", "kind": "default" },
+    { "id": "turing", "at": "1950-01-01T00:00:00Z", "title": "1950 · Pregunta de Turing", "detail": "El juego de imitación formula una pregunta operacional.", "lane": "fundamentos", "kind": "default" },
+    { "id": "dartmouth", "at": "1955-01-01T00:00:00Z", "title": "1955–1956 · Dartmouth", "detail": "La propuesta y el encuentro consolidan el nombre artificial intelligence.", "lane": "fundamentos", "kind": "change" },
+    { "id": "perceptron", "at": "1958-01-01T00:00:00Z", "title": "1958 · Perceptrón", "detail": "Aprender una frontera de clasificación desde ejemplos.", "lane": "aprendizaje", "kind": "default" },
+    { "id": "reglas", "at": "1975-01-01T00:00:00Z", "title": "1970–1980 · Reglas e inviernos", "detail": "Sistemas expertos útiles en dominios delimitados y límites de expectativas.", "lane": "sistemas", "kind": "alert" },
+    { "id": "retropropagacion", "at": "1986-01-01T00:00:00Z", "title": "1986 · Retropropagación", "detail": "Hace más práctico entrenar redes multicapa.", "lane": "aprendizaje", "kind": "default" },
+    { "id": "deep-blue", "at": "1997-01-01T00:00:00Z", "title": "1997 · Deep Blue", "detail": "Rendimiento específico extraordinario bajo reglas de ajedrez.", "lane": "sistemas", "kind": "default" },
+    { "id": "alexnet", "at": "2012-01-01T00:00:00Z", "title": "2012 · AlexNet", "detail": "Redes profundas, datos y aceleración impulsan la visión.", "lane": "aprendizaje", "kind": "change" },
+    { "id": "transformer", "at": "2017-01-01T00:00:00Z", "title": "2017 · Transformer", "detail": "La atención se vuelve central para modelar secuencias.", "lane": "aprendizaje", "kind": "change" },
+    { "id": "llm", "at": "2020-01-01T00:00:00Z", "title": "2018–2022 · Expansión de LLM", "detail": "La escala amplía capacidades generativas y la necesidad de evaluación.", "lane": "sistemas", "kind": "change" },
+    { "id": "react", "at": "2022-01-01T00:00:00Z", "title": "2022 · ReAct y sistemas", "detail": "Modelo, memoria, herramientas y controles se integran en sistemas agénticos.", "lane": "sistemas", "kind": "action" }
+  ]
+}

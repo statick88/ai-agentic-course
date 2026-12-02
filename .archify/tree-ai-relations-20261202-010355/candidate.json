@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "diagram_type": "tree",
+  "meta": {
+    "title": "Relación entre IA, ML, deep learning y LLM",
+    "locale": "es",
+    "output": "assets/diagrams/ai-relations.html",
+    "quality_profile": "showcase",
+    "legend": { "mode": "hidden" }
+  },
+  "layout": { "direction": "down", "gapX": 28, "gapY": 34, "nodeW": 132, "nodeMaxW": 180 },
+  "nodes": [
+    { "id": "ia", "label": "IA", "sublabel": "técnicas para tareas" },
+    { "id": "ml", "label": "ML", "parent": "ia", "sublabel": "aprende patrones" },
+    { "id": "deep", "label": "Deep learning", "parent": "ml", "sublabel": "redes multicapa" },
+    { "id": "generativa", "label": "IA generativa", "parent": "ia", "sublabel": "produce secuencias" },
+    { "id": "llm", "label": "LLM", "parent": "generativa", "sublabel": "lenguaje" }
+  ]
+}

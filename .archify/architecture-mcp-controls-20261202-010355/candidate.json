@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "MCP conecta capacidades; los controles siguen fuera del protocolo",
+    "locale": "es",
+    "output": "assets/diagrams/mcp-controls.html",
+    "quality_profile": "showcase",
+    "legend": { "mode": "hidden" }
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    { "id": "cliente", "type": "frontend", "label": "Cliente", "sublabel": "descubre capacidades" },
+    { "id": "servidor", "type": "backend", "label": "Servidor MCP", "sublabel": "expone una interfaz" },
+    { "id": "herramienta", "type": "external", "label": "Herramienta", "sublabel": "realiza una operación" },
+    { "id": "controles", "type": "security", "label": "Controles del sistema", "sublabel": "identidad, autorización y validación" }
+  ],
+  "connections": [
+    { "from": "cliente", "to": "servidor", "label": "descubre y solicita", "variant": "emphasis" },
+    { "from": "servidor", "to": "herramienta", "label": "invoca capacidad" },
+    { "from": "controles", "to": "herramienta", "label": "aplica permisos", "variant": "security" },
+    { "from": "controles", "to": "servidor", "label": "valida alcance", "variant": "security" }
+  ]
+}

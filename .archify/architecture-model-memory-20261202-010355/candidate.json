@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Pesos del modelo y memoria persistente",
+    "locale": "es",
+    "output": "assets/diagrams/model-memory.html",
+    "quality_profile": "showcase",
+    "legend": { "mode": "hidden" }
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    { "id": "consulta", "type": "external", "label": "Consulta", "sublabel": "necesidad actual" },
+    { "id": "memoria", "type": "database", "label": "Memoria persistente", "sublabel": "hechos o contexto guardados" },
+    { "id": "contexto", "type": "frontend", "label": "Contexto de inferencia", "sublabel": "información disponible ahora" },
+    { "id": "modelo", "type": "backend", "label": "Modelo", "sublabel": "pesos o parámetros entrenados" },
+    { "id": "respuesta", "type": "external", "label": "Respuesta", "sublabel": "salida generada" }
+  ],
+  "connections": [
+    { "from": "consulta", "to": "contexto", "label": "aporta la petición", "variant": "emphasis" },
+    { "from": "memoria", "to": "contexto", "label": "recupera contexto", "variant": "dashed" },
+    { "from": "contexto", "to": "modelo", "label": "condiciona inferencia", "variant": "emphasis" },
+    { "from": "modelo", "to": "respuesta", "label": "predice una salida" }
+  ]
+}
